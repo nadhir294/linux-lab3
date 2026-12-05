@@ -1,0 +1,6122 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 17
+/Kids [ 4 0 R 16 0 R 19 0 R 22 0 R 25 0 R 28 0 R 31 0 R 33 0 R 35 0 R 38 0 R 40 0 R 42 0 R 62 0 R 81 0 R 99 0 R 115 0 R 120 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/G3 6 0 R
+>>
+/Font <<
+/F1 7 0 R
+/F1-0 8 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 8954
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 732.8661 cm
+q
+BT 1 0 0 1 0 30 Tm 26 TL /F2 22 Tf .121569 .176471 .239216 rg (Linux & Shell Lab 3: Processes, Jobs and) Tj T* (Scripts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 714.8661 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (Student worksheet | Name: ______________________ Group: ________ Date: ______________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 634.8661 cm
+q
+BT 1 0 0 1 0 60 Tm 14 TL /F1 10 Tf 0 0 0 rg (In Labs 1 and 2 you learned to manage files and search them. Today you will look ) Tj /F2 10 Tf (inside the computer) Tj T* (while your commands run) Tj /F1 10 Tf (: what a process is, how to watch processes, how to pause and stop them,) Tj T* (and how to write a small script that checks on them. Type every command yourself. Process numbers) Tj T* (\(PIDs\) are different on every computer, so your numbers will not match the green boxes: compare the) Tj T* /F2 10 Tf (shape) Tj /F1 10 Tf ( of the output, not the numbers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 604.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (What you will learn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 584.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 4 Tm /F1 10 Tf 14 TL (What a process is and how it is born, lives and ends) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 568.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (How to watch processes with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps) Tj /F1 10 Tf 0 0 0 rg (, ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg ( and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (htop) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 552.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 4 Tm /F1 10 Tf 14 TL (How to run jobs in the background, pause them, resume them and stop them) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 536.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (How to write a script with variables, arguments and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (if) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 520.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F1 10 Tf 0 0 0 rg (How to check disk use and make archives with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (df) Tj /F1 10 Tf 0 0 0 rg (, ) Tj /F3 10 Tf .639216 .082353 .082353 rg (du) Tj /F1 10 Tf 0 0 0 rg ( and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (tar) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 514.8661 cm
+Q
+q
+1 0 0 1 62.69291 484.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (Part 0: Revision and setup \(10 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 464.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Create the practice folder and a small log file) Tj /F1 10 Tf ( \(you used ) Tj /F3 10 Tf .639216 .082353 .082353 rg (printf) Tj /F1 10 Tf 0 0 0 rg ( in Lab 2\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 392.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 67 481.8898 -67 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 46.5 Tm /F3 8.5 Tf 11 TL (cd ~) Tj T* (mkdir lab3) Tj T* (cd lab3) Tj T* (printf "INFO start\\nERROR disk\\nINFO login\\nERROR net\\n" > log.txt) Tj T* (cat log.txt) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 67 m 481.8898 67 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 67 l S
+n 481.8898 0 m 481.8898 67 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 386.8661 cm
+Q
+q
+1 0 0 1 62.69291 372.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Expected output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 315.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 56 481.8898 -56 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 35.5 Tm /F3 8.5 Tf 11 TL (INFO start) Tj T* (ERROR disk) Tj T* (INFO login) Tj T* (ERROR net) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 56 m 481.8898 56 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 56 l S
+n 481.8898 0 m 481.8898 56 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 309.8661 cm
+Q
+q
+1 0 0 1 62.69291 281.8661 cm
+q
+BT 1 0 0 1 0 18 Tm -0.047381 Tw 14 TL /F2 10 Tf 0 0 0 rg (Quick drills.) Tj /F1 10 Tf ( Without looking at your notes, write the command for each job. Then test the ones you can in) Tj T* 0 Tw (the terminal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 262.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (1.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Write the word ) Tj /F3 10 Tf .639216 .082353 .082353 rg (hi) Tj /F1 10 Tf 0 0 0 rg ( into a new file ) Tj /F3 10 Tf .639216 .082353 .082353 rg (a.txt) Tj /F1 10 Tf 0 0 0 rg (: ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 246.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (2.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Add the word ) Tj /F3 10 Tf .639216 .082353 .082353 rg (bye) Tj /F1 10 Tf 0 0 0 rg ( to the end of ) Tj /F3 10 Tf .639216 .082353 .082353 rg (a.txt) Tj /F1 10 Tf 0 0 0 rg (: ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 216.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (3.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Count how many lines of ) Tj /F3 10 Tf .639216 .082353 .082353 rg (log.txt) Tj /F1 10 Tf 0 0 0 rg ( contain ERROR, with one command:) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 200.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (4.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Make a file ) Tj /F3 10 Tf .639216 .082353 .082353 rg (run.sh) Tj /F1 10 Tf 0 0 0 rg ( runnable, then run it: ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 184.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (5.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Show how many items are in ) Tj /F3 10 Tf .639216 .082353 .082353 rg (/etc) Tj /F1 10 Tf 0 0 0 rg ( using a pipe: ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 178.8661 cm
+Q
+q
+1 0 0 1 62.69291 148.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (Part 1: Process lifecycle \(15 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 114.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F1 10 Tf 0 0 0 rg (A ) Tj /F2 10 Tf (program) Tj /F1 10 Tf ( is a file stored on disk, such as ) Tj /F3 10 Tf .639216 .082353 .082353 rg (/bin/ls) Tj /F1 10 Tf 0 0 0 rg (. A ) Tj /F2 10 Tf (process) Tj /F1 10 Tf ( is a program that is ) Tj /F2 10 Tf (running) Tj /F1 10 Tf (. Each time) Tj T* (you press Enter on a command, the shell \() Tj /F3 10 Tf .639216 .082353 .082353 rg (bash) Tj /F1 10 Tf 0 0 0 rg (\) creates a new process for it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 95.86614 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (PID) Tj /F1 10 Tf (: the process ID, a unique number) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 65.86614 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 18 Tm 14 TL /F2 10 Tf 0 0 0 rg (PPID) Tj /F1 10 Tf (: the parent process ID. Every process is created by a parent. Here ) Tj /F3 10 Tf .639216 .082353 .082353 rg (bash) Tj /F1 10 Tf 0 0 0 rg ( is the parent of every) Tj T* (command you type) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0.15 0.75 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 263.5329 267.7961 Tm
+(echo hi \076 a\056txt) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 258.4529 251.7961 Tm
+(echo bye \076\076 a\056txt) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 221.7961 Tm
+(grep \055c ERROR log\056txt) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 266.4429 205.7961 Tm
+(chmod \053x run\056sh \046\046 \056\057run\056sh) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 298.8929 189.7961 Tm
+(ls \057etc \174 wc \055l) Tj
+T*
+ET
+Q
+
+Q
+q
+0.0 0.0 595.91998 841.91998 re
+W
+n
+0.23999999 0 0 -0.23999999 0 841.91998 cm
+q
+0 0 2483.3496 3508.3496 re
+W*
+n
+q
+3.125 0 0 3.125 0 0 cm
+0 0.149 0.749 RG
+0 0.149 0.749 rg
+/G3 gs
+BT
+/F4 13.3299999 Tf
+1 0 0 -1 257.53125 159 Tm
+(\0006) Tj
+8.8897552 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000\134) Tj
+6.6640625 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000G) Tj
+7.4124756 0 Td
+(\000\003) Tj
+3.7029877 0 Td
+(\0000) Tj
+11.1024323 0 Td
+(\000R) Tj
+7.4124756 0 Td
+(\000K) Tj
+7.4124756 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000P) Tj
+11.1024323 0 Td
+(\000H) Tj
+7.4124756 0 Td
+(\000G) Tj
+7.4124756 0 Td
+(\000\003) Tj
+3.7029877 0 Td
+(\0001) Tj
+9.6251526 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000G) Tj
+7.4124756 0 Td
+(\000K) Tj
+7.4124756 0 Td
+(\000L) Tj
+2.9610901 0 Td
+(\000U) Tj
+ET
+BT
+/F4 13.3299999 Tf
+1 0 0 -1 485.0625 159 Tm
+(\000\024) Tj
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/ca 1
+/BM /Normal
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/Subtype /Type0
+/BaseFont /AAAAAA+LiberationSans
+/Encoding /Identity-H
+/DescendantFonts [ 12 0 R ]
+/ToUnicode 15 0 R
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/FontDescriptor 13 0 R
+/BaseFont /AAAAAA+LiberationSans
+/Subtype /CIDFontType2
+/CIDToGIDMap /Identity
+/CIDSystemInfo <<
+/Registry (Adobe)
+/Ordering (Identity)
+/Supplement 0
+>>
+/W [ 0 [ 750 0 0 277.83203 ] 20 [ 556.15234 ] 48 [ 833.00781 722.16797 ] 54 [ 666.99219 ] 68 75 556.15234 76 [ 222.16797 0 0 0 833.00781 0 556.15234 0 0 333.00781 ] ]
+/DW 500
+>>
+endobj
+13 0 obj
+<<
+/Type /FontDescriptor
+/FontName /AAAAAA+LiberationSans
+/Flags 4
+/Ascent 905.27344
+/Descent -211.91406
+/StemV 45.898438
+/CapHeight -687.98828
+/ItalicAngle 0
+/FontBBox [ -543.94531 -303.22266 1301.75781 979.98047 ]
+/FontFile2 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length1 8420
+/Filter /FlateDecode
+/Length 5269
+>>
+stream
+xú•XxT’µ˛◊yÃ#Øô…Ûê	ÃN&Ä'!è!@ ôÅd∆`&	¡ô d®dd‚µ|bAã‹¢®‹+≠Ç ;Ä%¯®—⁄á*Ωµıªm-i≈ﬁ∂J„µZΩ∆dÓ=g&!"µ~Ì⁄Ûù≥˜z¸{Ìµ÷ﬁ{æêÅ./n,≠∏ıÓ=nÄæ ºÍ⁄HîøJ∞ Ù)Ä;W›–)_˛´∫œ √BÄ€≤:∫Ê⁄€"ﬂµi`<∂&ãBÇ¿˚ ¨kÆŸ∏˙Ã™Cı@÷I =∑Ω-“öä≠†0ÄÈÌÌmëÙù¸Ø ö†∞˝⁄Œõ™Oˆ ¸LÄ:ØÈXY©‡n¬µëõ¢¸I˛,Äœ»Î#◊∂M∏µÍ@8–c—éXgºª *–‰—m—°g.[ òﬁ¯j <L‡`≈„‡°≠}95`	ÆÇ¨(≈U ∑è Ä¿Cß¯ãÊEà „‹·E®N96¯ùœnNYß#é•Â:á∑€y§`mãeŒ«pòt¡èΩˇ˚∞ˆ~˚ñ©πÉﬂ˙f :„[ÄÓ]Çx·	⁄µåÿo˛gXÕeöD.’ p		?ŒS˘º∆jx!c£¯Û·zrÁ“ë0Ë•3ü ¬,q≥k^ÈÒ ≤ìë»ÜÄ( 	V=N2 ±çà†kq-:∞„q›æWËíV¥üóƒﬂπX˚RL∆íÎk∂˙ÆëJ£mÔ7Æ[oÔÛMz;ƒíh¬á¬á¢Go—±Õ∞’ úYWı+¸ö$ƒ∞Á_G˘˙d8Äßƒ·©˘‚R,ˇgÑÆ”_z¡¯~˙ÓΩ`˛-#∫#<.…ª(>¥Ω #öµj¥3ÊÏJˆ	pS≤œ!Îí}”0=Ÿ∆Ëà»GA≤oÄvV,ƒZ¨D6 ÇN¨E÷ÎıΩö?ñ‰ ®¿Tîc**11¨B÷£U◊ëQ˘¢XÚ(Z⁄∞◊„D∞·Ë÷`-÷`≠.πmhÖåV]3´–Å(6bÉÆ’éN»òåUò¢˚XÜrîA∆eË@÷‡¥AFµæW£˙Û¸åS!#Eó}5^d›ÕèZ›æ2`=Va* ûO‚‚f‰`£˛¸bg!7qÌnÛæÚ‚ˇg)qæ‚^ƒaÏ˝Çhnpºó}<≠˜¡∂ØÄ=Å…ﬁNÏ∆=WoÓ¿6Ï√±1º0÷a#æÖÉË≈ì M$7æè´ì“_„µãC—ÔË5<àßp5ƒq\çG ÓÓC<»5`=˜ø∑„^Ï≈„¥€ı[u-√
+‹ûXÅ6t\ ⁄ç¯6nF◊yñ∏9˛W§~w‡^l«.¨≈u‚IX>üˇ”Ñ? }¯Mºƒ;$û¡≥∫…Ê[c-øé˚.«}¿XÉ°ˇ∏m¸ºØàÊøLÜÕB;≤Ö◊µäˇ|xÓ¿Øq œa/ﬁòÁÑô< ™BÕMæÁìŸp–<Ú¬ÕÜõf°âf¬≠…·%#˝˘8	ﬁ‘7DááCî≤xê‰A˙80ŸÒ°≤„¸ó8>´éñÅMúe`Ò@À¿ˆÅ√bÍªg'8ﬁ˘Ωﬂa˘=yÔœu¸ÆﬂÔx£ˇLˇ@?ÔÌwO˜˜˚%«_Œ≈ÁËèMÔ◊æ◊ÙÁ
+4˝Èèl˙ÔZ4˝q«€óûi:C|”o/Âõ~√«ñ_8~¡ÈÔO$ªˇçWË≈æ9éóEéæ7Ÿ?AÅﬁhoW/ﬂÔÛ∆{3+¸é„û„ãèwﬂt¸Ò„áè•ÔRÙ»ﬁ#Ïo9B;û%ˆ,Yû%ìÂ®ÁË¿QæãÌ`c}Ï4„K{s{±C\ﬂ°”á∏“ÉûÉ‹„OSﬂÅ”∏≈˚∑ÔÁJ˜wÏi|ø∞ÁëBG‡ÍÿE/Ì¢]˛ÒéávÊ9,;;7Ì‹æ3æS,{¿˚ ◊ı E∑wmÁvlßæÌß∑sãÔkπØ„>˛n‹Ò¯]tÁÂéŒò«9:÷œq¨˜W:ÚIjÁñöånæ…¿«·@ë£%P‰∏ _ÓX÷\Îhˆó;≤*2õD‚õÑ
+æÈû“¯9¸B˛˛V^®è{[Î9o}ÂLø∑ﬁ5ŸˇFÄ¯eG≠ø“qôø“qÿOg¸~ÆÀOπ9M6≤4Y+,M°â@á≈ci±l≤K©e±•√≤›r∆∑=ñMñﬂZÍ %ëziGœíFU≠Î5∆Íò1∞å—Êj‘ûﬁ˙ffÿ¬–‘º,ÿCtËÆm€0|´h≤¯Pkm2Ø÷Èj2Î¯û\Ã≈:cù◊´Q¢ÉNUç≈¥i#5!”{§∆Th˙±ŒòJjÁıà©±Nä≈:ÎÏåu∆hE,÷ã!Sc1R°íäòöƒEÍT’1ÍäXgbäXlE,£X,ñúNZÔeÀöC¡¶%çıÅ≈ãÆXXw˘Ç⁄À¸æöÍ˘ÛºûπóŒô=´jÊåÈïÂe•SKä'O*r*ù)€fµd§ß¶òMFÉ(°Xfˆ1ﬁ%€¸≈ßDjKäeü‘^SRÏS¸a&GdÊ3°H©≠’YJÑ…aôEò√3oDf´/–Ù&4Ω£ödïÁ`é6Ö"≥S5ä‹KÕıAEf€jîêÃŒÈ˝+ÙæP§“kîê”YR,Î^iﬁ >Êø°Ω€Æ))¶û‘îj•∫-•§=)©’JujI1ÿd%⁄CìÁíﬁ·&˚fıp0•k”2ﬁÂã¥≤@}–Wcw:C%≈XÜR£ãP≠C2C53ÍêÚZÕulï{ä˚∫ÔÎµbeXMkUZ#W	ïwÛæÓÓ{òMeSî6ÂÊ≥RI±Øç+5>¶j®u£Û‘ùüíòË≤*r˜«`VŒΩˇEN$…1∏¨CÎ2ÆöQC–©ë›Ø¯√››~Eˆwáª#ΩÒÆïälU∫{““∫£æ∞Ã2äÙ∆ü€jg˛˚BÃnßY°‰“˝u,´~Yêq.ø‹aºãÒ.è‚úiw⁄FuOf¨f-¬NßÜ≠Ω^¨,)v≤Æ˙`b,c•˝º•jàqaM“7"…i“$]#íQÛ∞‚,)Ækv3¡µ†UÒ≠eﬁ≠÷µí…ëuZb+À¯õ›©tg⁄‰™“êÆ+3ﬁµ†u≠Ãƒ"f–¨∆0°H3È∂ÍÉåø%^ÁÏ›L(≤e Uä\U™·¯_8˘ª°]b]+ÂíbV´&
+aIêykdÛFíÛıîï˙_$Ã(º∂FO&+U¢,[ô?ö]Õ-ﬂ⁄∆†ní4cŸ’·UI+VÍ”˜ïÏÎ◊$\–∞î˙‡	∏„˝=”d˚Q7¶!T£)ÁV_‰Î∂Æfé∞Ωï…·’r–Ódﬁ£HH	∂Ö¥≤S¨lJø]/éê^+KÇuçJ]}spf“ëÑ@É\æ`î†=√D3πLrê≥Û!&∏¨Lt…~&∏î˘sò‡bFóâ]VfHpµ¬ù?Gí#⁄lJ?õ"˚⁄jíz⁄¯†¢VN’µ#hm»(\]kwÜú	*)Êò‡íì3—e“ÇZ;"‚]2\&∆π™kuñKI+z9®¥)!•]fﬁ@P[õ= …`Ë1OÊj…FcÇURÃ‡¨[2:–Ç…¸™}lpŸe˙xtX{Åx¡àXÓ6)uç›∏í„\¥ˆŒ¥Ÿı≥@€–ä?¢»VŸüÿ–›=^Ø∂ô€gi  Ç÷n•18G◊Æk~√~≥6W&Í®n…¸í‚Û{⁄Rﬂ„•-çÕ¡V@ﬁ≤$xÑ#Æ:<?‘SH[ÍÉ'd¿´s9ç´1µÅ¨4§Ü‡Œ§Î€OxÅ.]*Ë}º™ó†ÛL#<¬™^.¡≥&&*“'ÚÇ√™^!!ÒéhX’kJ∫tûN=–BÊMΩ&ØŸõ∆•sˆ“XGDØÈ9ÃÑ£iîNˆû.Æ∫Ag˜RWèŸkOht¡LﬁÑá[öŒO›‘<öÜt≤ÎœP(4_£íbü‘Æ‘i◊äOn’
+Â÷P{w8§m6‰2Œ≈81RÊÇq ‹‚i,EiõœRï˘ﬂ£Ò=	æA„ï˘årÈˇÕªW`§U¿≤†S±29ˇ5{∑ıúñ©êZR‹m}∑úˆMB¨7Éáo:gyo6âº ûS•ßlôTUes€‹ÂeYNõ3ÀÊ¥ù⁄Y»ü7∂I¨Ã˛§}Q⁄q3R†z≥«•¶âÇ¿&uÜ ¡£⁄‡ñ<nw©[Cµπ›ÂeÓJßM¨tπmŒú=¥f¯∫‚;tÂnaŒ;ﬁîvk∏ON‹å|jH»∑¶g‰gÿ˘)≈¬√òÕgdÓ(†;(Z@≠TS@”
+H.†Ï˙®ÄN–´¥OWË,†p-—¨$–ö≥∫¯XÌ‘≈›æPó}T@oÍ¢;«‡&@à[uìúP@3Œ–Îc∞@©#@œè ’ç –Ÿ¨Æ‚¢˙¸ﬁÚË˛£Äå+ñÎ‘¢?ØK“Ü$%Ö_úóå¬ìÁˆ∏›6w2°n=¸N€¥#)TJ≤)67M†ºπ4É‹6q©π|“Œªá∑œtÚ¬ÅA∫1€e0πÕ˝ò?∏g«—∂œΩ|ﬂÅı/~æD‹¸yÈÏ{&L~"áˇŸgõ9eq3“ñ"%%›(b∫h…H%oÇò)[®œBÃB{-‘e°®Ö¬
+XH∂–®„∏uèG
+0QÑŒGã*mnõ0k(C¸ñ˚,Ì†¿"O~7÷æ‰˜Ë~,èø/|*ÓB	Ó˜:“0æ@…5àbnÑ“©i÷¨‹⁄i°¥µiº%çîﬁ¯ﬁ™¨‹Zø≤TY≠È
+•	i
+?nú‹ÍO°ÒT7ûxå'≥8~ú¿õ[Ba5®∆@>˜ÚÂÀUHwÀ
+=a™-UU-+ñ/WıÂçYeNôü1Å‹”+ßMÂ&MÂ+ß:+rÛåSIôh»…û@yD·”·7Üﬂj8!ü>z‚5œÜ«¬Oj≠§‚>vø‡xÊ·˝G|∑ø2oÛk™t◊˜I´]õn‹tãoÈÃ¢\◊ÂÀn^¸Ï´ﬂÏqF€¢Ûöf´á:k…p∏2˛æAAÓ˜.ïßL1s2,Syﬁíì/TîèóÍC„seÿåSÍCF£û≤dtdp©|FÜÕñŸ¨(Ñê€WA{+hGuUP¥Ç¬®†2ù9¶Ù¥∏Ëõø¥e≈ÚÎlôU•zt4Êÿ∏hë'UNõÓ° iE DÉqR¶≥"7«ñùÎÆòëcP&MR2hR≈\∫îå\Nv.=ˆƒæ∑ˇˆ◊ËM◊ßæ0ïÓ<˘”KfÁ;k.k]f0¯é7Øz8ÙÉMw¯[≤ÓzÍòAò}ÁÜÜf>ﬂ3<5PoåZ◊Fo]sOÛ£ç!Å+k≠ÜµØ‹K„ÔÛ‚I‰b"ñzÀ«##√íg∞
+ïÃú ï7ô‰@»dÂÛ!>wG!E…QHÒBÍ/§æBJÏ∫ëUkU y<c ÿ]^Ê  e"g≥jwO≤πmŸy T™$mù”KÁ++æ}Û©óÈ˛[ˆUp‹1√Aﬁ8Ù´õÓŸ››˝o[6>”ﬁLŸ$q”õWn§ó≥ˆO∑v^B—w^}ÛÃ[?~-ôaIXÑLå√ç^ñÕ`§•mº=ﬂ` ?ÅP˙8 ∆ç3[,πÅê≈jÊ!sÓi;ıŸiØùvÿ©ÀNQ;ÖÌ∞SôùÆª0£Zµî&{_*rm53Ú8ß∂‘L∑lÀô§W∑ë≤ﬁy˝∂qèEÜü˙`pOÙˆsñ˜‹±€@ü<˜ìµ%q– ß4ö0Ù≤‘˝Ù£áwÉp?¿ˇE<		aÔÏõ-”dÃ4éÀœ¯LcüÒ÷”˘‘óO,ü>–üÒ|ÍœßQÊﬁ|äÊ”Ëπ∏a√Üƒ:‹ôUc”S^Fs…≠Uùbõñÿç⁄ÅcÀ6È“YO|É=˘Ï%·¶Mªè3øy›™√?*ÂûŸ–1ç=4tªxr¯∂KoOß}Ω¶K≈ì˙Õ∫ﬁ[ÀçìY¥9Ñ∆!n¶~3ù1Süôòô7Sóô¢frò	f˙`åhØôvòi±.Z~·aü\Ñ'y•Íu•;á∑πm˜;vLî¸¨_ò5¯Cêˆµ‹†ã0ÖnÛ∆•)Ä”Ïî3MfŸ¨^R‡
+Ñ
+¨í99B îcM≥8Õ»iU©N%èˆÄ*YTzO•3*=Ø“”*mUÈï:Tö≠KSUZ˜ûJØÎ‚√∫xìJÀTZ¨í]•Aït„QÖù*%&PuA•èT˙ıÙ&ïÆViö.≤®T5®ÀûWiØnŸ©C◊ç∏ñ™Oêò~üÓWBj◊AO´ƒıÈñ;T
+kyS©L•Rï†íiÙ∆lπ»u:ˆBΩn]ÏæŸû—ΩØûørmôU#˜nQ≤∞¶MrO‡Ú‹z…%_:;!Á±4ª˚®· q<«œ⁄uÕ-€¯ôè_∑Ô°#K£7‹¡=ÛËMlÔ–6æÒ≈Kƒ‚™≈±ÊïW_>Ú∫Vëèﬁt¯ﬂá∂%Œ3aº∞)»E≠∑ÿfHÖyí)C?ƒ≤µClØD;$Íí(*QX¢ÄDeùëF´mt√è˛$+ó<¡2˘ÑØ˙n∆ˆós“ªü˛˘≈ª}l€÷á˛c+7a¯Ïü…I6Ælx`¯w˝ØøÒõ_æuâz‰∂ãê≈k5deiŸ9CäU∞ œÿÎøºÃ≠≈*7GèQ^N">˜ò5∫∫–U8'z?wCwØkÎÍîoßº|lË$‚ï¸Á¬,‰“Yo<Àd±e¶òÕº%SêÚLYñ¨<õŸ1Ç˝Aânó®S¢Vâ$ö/—4â
+% îàìË#âŒJÙüΩ"—1âˆI4VÈ˝\]M¬‡ócv}•¡X}bÌïhßDwé$dâD5zNdâ≤%$˙@¢~âﬁîËUÈkÈœËóºÕI˝QÂQÕQµQÃ±:\`ıçîJ@¢Râ¨:s‰ü™^/-_ﬁ@_¯K˙•ç‘r°ˆ?∞H€…5zÁh'ﬂƒIïπÓ
+ë;kó7#ÀM‹KóWM}j•m∏±Ô¨ò±ê˜ü˚ﬁp∏∫s€ï©˜>QÖ °ì~õ˛Ægááˆ7ˇ≠•=
+endstream
+endobj
+15 0 obj
+<<
+/Filter /FlateDecode
+/Length 299
+>>
+stream
+xú]ë…j√0ÜÔzä9&á y…R0Ü÷¡‡CÍÊliÏ
+jY» ¡o_§IRËAﬂ,ˇåfx’ú£=7À=⁄(áÀ|u°«Qñ§†¥Ù7ä∑ú:Àx’ú€uÒ85fòYQ Oı‚›
+õg5˜∏e¸›)t⁄å∞πTÌñÒˆjÌNh<Vñ†p`ºzÌÏ[7!ò∂kØ˝∫ªTÌ_ƒ◊j“»	u#gÖãÌ$∫Œå»
+!Ñ(°®Î∫.ıœ¢¨~êﬂùã—Y	Ö©(%y§,âî"Ì≥H9˘‰€¢3QJTÌ#S¢äË)ˆs´ú›˚x¥ùâ{È‰§õâN$üìÒÖå§{8›tI)|9¨Ê1Oyuçè˚ã3””+∂≥Y·¸âéóË
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 18 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 8991
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 18 Tm 14 TL /F2 10 Tf 0 0 0 rg (PID 1) Tj /F1 10 Tf (: the first process started at boot. On Ubuntu it is ) Tj /F3 10 Tf .639216 .082353 .082353 rg (systemd) Tj /F1 10 Tf 0 0 0 rg (, and every other process descends) Tj T* (from it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 740.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 14 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (State) Tj /F1 10 Tf (: what the process is doing right now, shown as a letter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 734.8661 cm
+Q
+q
+1 0 0 1 56.69291 622.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 112 481.8898 -20 re f*
+1 1 1 rg
+n 0 92 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 72 481.8898 -20 re f*
+1 1 1 rg
+n 0 52 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 32 481.8898 -32 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 96 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (State) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 96 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Letter) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.063 96 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Meaning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.5039 96 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Running / ready) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 76 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (R) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.063 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Using the CPU or waiting for its turn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.5039 76 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F3 9 Tf .639216 .082353 .082353 rg (yes > /dev/null) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 56 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Sleeping) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 56 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (S) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.063 56 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Waiting for an event: a key press, a timer, the network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.5039 56 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F3 9 Tf .639216 .082353 .082353 rg (sleep 100) Tj /F1 9 Tf 0 0 0 rg (, an idle shell) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 36 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Stopped) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 36 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (T) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.063 36 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Paused \(for example by ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 9 Tf 0 0 0 rg (\). It can be resumed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.5039 36 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (A job after ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 16 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Zombie) Tj T* ET
+Q
+Q
+q
+1 0 0 1 91.03937 16 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (Z) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142.063 4 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Finished, but its parent has not yet read its exit status.) Tj T* (Shown as ) Tj /F3 9 Tf .639216 .082353 .082353 rg (<) Tj (defunct) Tj (>) Tj T* ET
+Q
+Q
+q
+1 0 0 1 374.5039 16 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Rare and harmless) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 112 m 481.8898 112 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 112 l S
+n 481.8898 0 m 481.8898 112 l S
+n 0 92 m 481.8898 92 l S
+n 0 72 m 481.8898 72 l S
+n 0 52 m 481.8898 52 l S
+n 0 32 m 481.8898 32 l S
+n 85.03937 0 m 85.03937 112 l S
+n 136.063 0 m 136.063 112 l S
+n 368.5039 0 m 368.5039 112 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 614.8661 cm
+Q
+q
+1 0 0 1 62.69291 600.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (The lifecycle of a process:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 462.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 133 481.8898 -133 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 112.5 Tm /F3 8.5 Tf 11 TL ( fork\(\)          CPU assigned                 job ends) Tj T* (   |                  |                          |) Tj T* (   v                  v                          v) Tj T* ( CREATED -----> READY <==> RUNNING ---------> TERMINATED ---> ZOMBIE ---> removed) Tj T* (                  ^           |                                \(until the parent) Tj T* (                  |           | waits for a key,                reads its exit) Tj T* (                  |           | a timer, the disk...            status\)) Tj T* (                  |           v) Tj T* (                  +------ SLEEPING \(S\)) Tj T* (                  |) Tj T* (                  +------ STOPPED \(T\) <---- Ctrl+Z   \(resume with fg or bg\)) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 133 m 481.8898 133 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 133 l S
+n 481.8898 0 m 481.8898 133 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 456.8661 cm
+Q
+q
+1 0 0 1 62.69291 442.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Try it.) Tj /F1 10 Tf ( Find out who you are and who your parent is:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 392.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL (echo $$) Tj T* (echo $PPID) Tj T* (ps -f) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 386.8661 cm
+Q
+q
+1 0 0 1 62.69291 372.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Example output \(your numbers will differ\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 304.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 67 481.8898 -67 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 46.5 Tm /F3 8.5 Tf 11 TL (2101) Tj T* (2095) Tj T* (UID          PID    PPID  C STIME TTY          TIME CMD) Tj T* (student     2101    2095  0 11:31 pts/0    00:00:00 bash) Tj T* (student     2188    2101  0 11:35 pts/0    00:00:00 ps -f) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 67 m 481.8898 67 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 67 l S
+n 481.8898 0 m 481.8898 67 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 298.8661 cm
+Q
+q
+1 0 0 1 62.69291 270.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F3 10 Tf .639216 .082353 .082353 rg ($$) Tj /F1 10 Tf 0 0 0 rg ( is the PID of your shell and ) Tj /F3 10 Tf .639216 .082353 .082353 rg ($PPID) Tj /F1 10 Tf 0 0 0 rg ( is the PID of its parent \(the terminal program\). Now show the state) Tj T* (letters, and look at PID 1:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 231.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 34 481.8898 -34 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F3 8.5 Tf 11 TL (ps -o pid,ppid,stat,cmd) Tj T* (ps -p 1 -o pid,comm) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 34 m 481.8898 34 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 34 l S
+n 481.8898 0 m 481.8898 34 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 225.8661 cm
+Q
+q
+1 0 0 1 62.69291 211.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Example output \(your numbers will differ\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 143.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 67 481.8898 -67 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 46.5 Tm /F3 8.5 Tf 11 TL (    PID    PPID STAT CMD) Tj T* (   2101    2095 Ss   bash) Tj T* (   2201    2101 R+   ps -o pid,ppid,stat,cmd) Tj T* (    PID COMMAND) Tj T* (      1 systemd) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 67 m 481.8898 67 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 67 l S
+n 481.8898 0 m 481.8898 67 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 137.8661 cm
+Q
+q
+1 0 0 1 62.69291 123.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Questions:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 90.86614 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (1.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (In the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps -f) Tj /F1 10 Tf 0 0 0 rg ( output, how does the PPID of the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps) Tj /F1 10 Tf 0 0 0 rg ( command compare with the PID of your shell?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 74.86614 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (2.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 4 Tm /F1 10 Tf 14 TL 3.34 0 Td (Which program is PID 1 on Ubuntu? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0.15 0.75 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 95.79614 Tm
+(They are the same\072 bash is the parent of ps\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 244.8729 79.79614 Tm
+(systemd) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 21 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 8655
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (3.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 18 Tm /F1 10 Tf 14 TL 3.34 0 Td (What do we call a process that has finished but whose parent has not yet read its exit status? Which) Tj T* -3.34 0 Td (letter does it show? ____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 726.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (4.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (What does the state letter ) Tj /F3 10 Tf .639216 .082353 .082353 rg (S) Tj /F1 10 Tf 0 0 0 rg ( mean, and why are most processes in this state?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 720.8661 cm
+Q
+q
+1 0 0 1 62.69291 690.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (Part 2: Watching processes with ps, top and htop \(25 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 656.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F3 10 Tf .639216 .082353 .082353 rg (ps) Tj /F1 10 Tf 0 0 0 rg ( takes a ) Tj /F2 10 Tf (snapshot) Tj /F1 10 Tf ( of the processes at one moment. ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg ( and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (htop) Tj /F1 10 Tf 0 0 0 rg ( show a ) Tj /F2 10 Tf (live) Tj /F1 10 Tf ( view that refreshes) Tj T* (every few seconds.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 511.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 140 481.8898 -20 re f*
+1 1 1 rg
+n 0 120 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 100 481.8898 -20 re f*
+1 1 1 rg
+n 0 80 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 60 481.8898 -20 re f*
+1 1 1 rg
+n 0 40 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 20 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 124 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (What it shows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 104 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (ps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Only the processes of your current terminal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 84 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (ps -f) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 84 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Full format: adds PPID and start time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 64 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (ps aux) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 64 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (All processes of all users, with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (%CPU) Tj /F1 9 Tf 0 0 0 rg (, ) Tj /F3 9 Tf .639216 .082353 .082353 rg (%MEM) Tj /F1 9 Tf 0 0 0 rg ( and state \() Tj /F3 9 Tf .639216 .082353 .082353 rg (STAT) Tj /F1 9 Tf 0 0 0 rg (\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (ps -ef) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 44 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (All processes, with PPID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (ps aux | grep word) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 24 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Find processes whose command line contains ) Tj /F3 9 Tf .639216 .082353 .082353 rg (word) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (pgrep -a word) Tj T* ET
+Q
+Q
+q
+1 0 0 1 147.7323 4 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (List the PID and command of processes whose name contains ) Tj /F3 9 Tf .639216 .082353 .082353 rg (word) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 140 m 481.8898 140 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 140 l S
+n 481.8898 0 m 481.8898 140 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 141.7323 0 m 141.7323 140 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 503.8661 cm
+Q
+q
+1 0 0 1 62.69291 489.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Try it:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 417.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 67 481.8898 -67 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 46.5 Tm /F3 8.5 Tf 11 TL (ps) Tj T* (ps aux | head -n 5) Tj T* (sleep 200 &) Tj T* (ps aux | grep sleep) Tj T* (pgrep -a sleep) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 67 m 481.8898 67 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 67 l S
+n 481.8898 0 m 481.8898 67 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 411.8661 cm
+Q
+q
+1 0 0 1 62.69291 397.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Example output \(your numbers will differ\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 230.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 166 481.8898 -166 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 145.5 Tm /F3 8.5 Tf 11 TL (    PID TTY          TIME CMD) Tj T* (   2101 pts/0    00:00:00 bash) Tj T* (   2290 pts/0    00:00:00 ps) Tj T*  T* (USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND) Tj T* (root           1  0.0  0.1 168464 13288 ?        Ss   09:02   0:02 /sbin/init splash) Tj T* (root           2  0.0  0.0      0     0 ?        S    09:02   0:00 [kthreadd]) Tj T* (root           3  0.0  0.0      0     0 ?        I<   09:02   0:00 [rcu_gp]) Tj T* (root           4  0.0  0.0      0     0 ?        I<   09:02   0:00 [rcu_par_gp]) Tj T*  T* ([1] 2301) Tj T* (student   2301  0.0  0.0   8280   584 pts/0    S    11:40   0:00 sleep 200) Tj T* (student   2305  0.0  0.0   9216  2432 pts/0    S+   11:40   0:00 grep --color=auto sleep) Tj T* (2301 sleep 200) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 166 m 481.8898 166 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 166 l S
+n 481.8898 0 m 481.8898 166 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 224.8661 cm
+Q
+q
+1 0 0 1 62.69291 210.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Questions about ps:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 177.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (1.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 18 Tm /F1 10 Tf 14 TL 3.34 0 Td (Which command lists the processes of all users with their CPU and memory use?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 161.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (2.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Which column of ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps aux) Tj /F1 10 Tf 0 0 0 rg ( shows the process state? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 131.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (3.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Why does ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps aux | grep sleep) Tj /F1 10 Tf 0 0 0 rg ( also show a line for ) Tj /F3 10 Tf .639216 .082353 .082353 rg (grep) Tj /F1 10 Tf 0 0 0 rg (?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 125.8661 cm
+Q
+q
+1 0 0 1 62.69291 111.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F2 10 Tf 0 0 0 rg (: the live view.) Tj /F1 10 Tf ( Start it, look around for a few seconds, then press ) Tj /F3 10 Tf .639216 .082353 .082353 rg (q) Tj /F1 10 Tf 0 0 0 rg ( to quit:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 83.86614 cm
+q
+.952941 .956863 .964706 rg
+n 0 23 481.8898 -23 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.5 Tf 11 TL (top) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 23 m 481.8898 23 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 23 l S
+n 481.8898 0 m 481.8898 23 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 77.86614 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0.15 0.75 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 167.6229 761.7961 Tm
+(Zombie process\054 letter Z \050\074defunct\076\051\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 731.7961 Tm
+(Sleeping\072 most processes wait for an event\054 so they need no CPU\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 182.7961 Tm
+(ps aux) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 313.1129 166.7961 Tm
+(The STAT column\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 136.7961 Tm
+(grep itself is running\054 and its command line contains \042sleep\042\056) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 24 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2655
+>>
+stream
+Gb!;f>Bcj`&UsJXW0^)_]/E%*%0F4S]lM]WnZ9aYjs?4TK;=fAbsfN]29N,[.Kg#n5i>2d`,eCQ)QKj<X/`q<,R,atA(g%f#P``Kn*_)I%2Kmj64pHs!7Sp;Q`GMPU]F+Co)"<ikmq)AUF1A=jjJ9=0eCRYTU?-'L;:9H(k$@UoIKhGk)T'rpg>b+:LKciCDeD%$_un;OYZ_:(;I`G>FMWCO`<hMlF8HdAj8iuPrCn#il*F&Q7F[2X,:U.$k:3bL$+o>37]ZX6!&/s,P(r,P'b7VUZkk7hg,pp<?u,UT1?."7YqQ7qAT'9)F9J]9,Y^QF4&4>]@k9ho/Dl%Q;p(@B,QG(e^M\6ZOAQh%4JAVc[akN<=gKU9[bcUL9;^,Rr>L[9^9H]Ch;-jFfep#@TjERRcrQYP++/rm3Ih[R2ss<#tK2uXhl0moEWS;Ob?rK_&4Sg3oN,q>FO#bK587=do](aie@(Em,)?,$T8#c;:TIYe?VlXE6W')a3X8Y2"Yl&-FS\JU5UK0!]PA8`qp`b:WdNt"fPF[PAeS5FRehH?b3NWp?m*nio6Ws;2Cs@.eoBgWlP#'7"rFi"q0Gtgi[d1K:SPD3Gs9YQR??TNZR!EiBd<jK$c5<6OBU#\5l:3Yeeu5Zo<(AP7$--.EQZ>@hG$kB(LI_YFJMF9J/L/Zhkj&Qhg7cZG.7u5MjlBhsVX'FF9V(kqN/-&b+l;mHbYeI$d*.O"]oCVVf5WcOUP9q=m=V0$Pn'ZJ^gZ!-gd>'0:H()8MXeKS`@#1(4k[:F6*]<#)$pBM9"!49_E3Ddl>qWb@Bkm'UMsdc-_2UFriV>TY%UP:u0aAYN0ed9p\/cDrMq)ufm18f@6*VX'nBgsT$Niqi2K=GpQgk(8*,#.jG7Sdj3SlF5<dK9\qF"FYTYZ"7K$$smO^o)k_UdZoLF+H#G^c-R[/@.]kHa-fTcFV$>RHgspjhVW&Clc0gHb"?&sEcVpZK#I=:,+W\.aV[-+i^d1*r\dJ]"HFM?P)<Cu=_e9.Cp]Y;Xi9U>.Hd&*Pio5#7NMi8WH"Jq7hTsC+"p;PcBMK#gVFr>;7Md//7XcKh)GEo!/]rrEGR")TZW.5X>XXdWE5JtLTp:jmuXgZk!"&20%k:.UO=EM[BETelbL\l*Ce^]^@]<V:B_?I9bqA'-cFij8,$NSp@'T`fDfk`/aT;]?Q0biU3Vu?>>1aG8nEf3kO"Ds`gLbNGQ^h%k)A'Y!7A/.ZqDLNk-VmF#XdP/-8EFKS`Pd`HT?4AD_.S..MB=!77F67N/nRYBtCM[I[VbO?%O7t"[uUGM&<@8q2Eo"N+2%?-!1=geKq8o-(AfbCn-gGCt&d%buXO-LBcTL#FCdgeF4SFjI-;(;8VNE\Yi>_V6Y7&)7(#plK4Ss:D$7'P4kP8HZGhIiS6C%Y>+VbL\A\Tc"NL]Q)H2+;sJPjDOs4<kHsO:E6Wls?MfTuLiUe6q<YKN`c02c8BkPQ#K"TmkB%Oac=+Z/Bd:RNNB$?s*Hl,ZYiGPd*SPHoINh*p(L,u(P5Y*YFWfqZVJRQ.Bn/9Nf.*?-37_T%L9D1tb7$a9W3&Cf\$=^4T2)2kDj[b:2i"-0R-N<<]OX%@DFD<Y7%KQu^?e=Z?oJfdZmf%2[)u3,\M@qFk&J28%2d-:\g\?tlLU@k1WBq56GqnRTm8.A'4TbAbCllSK1K6QD(*JKMZ'[i%qfip'=fl#HS,@gHrtXt-1;M#:Z3qG_!s+#f#WZBpmQ_?9Ka]e22.8VLt`1qB*^$+ZNFDVqIX5[#Z?=_,ra_W_('HB!1r9na-5klAXFa:YJC+6@":F45e%\b$#II85`4S+Lc]T;([njGd\G,5;Bh4$=OuG'.*uPtkI@#j+gCFT0i$?$e]$jIY(SRA@2d1P=+Pkn$C&Abb;QpgdFRN=drbri2M#t^`j@@80CK^+]@hg8_*B7.,p93%!0`PiPkYN"W;n'B<OH"W"&5pFNSZ>ebNG>#59Fc;+^XD<1bKq-Xo>iC#Kgo"m\b#L1X<*qDT;)l,WDLoRc%eY:<;fg;>tY'0&DQC?c?b9r-cHcVnr75TZ^W%m@Cok]UZdQk@#EUr%cc30'rq<abH6<"o]]6);'BSQ95O$\J#e<,^6C]XimeEl,I"KFV]:DVdG+L/0ZP%2coDoJ7)4Y$%6ZT3+S<o_9-c22;Z#'D7MGT_HUoK0[.p:9G@]I:$Qp?F.NG@?&lR.VFV6`(daoYO"SXWm[/;,^=(Gg(dLaZ+J0O"Bo-h]Q;e!0:nRbD`aYHG/BhY\N.pLJhlksfP8<p_<H'ut6`dlbl=EJ4_Y(Ff%qkre1Rs2[5A`%UjQFLiZ+ZZ\QuRm*P#/D/]!?=226c+hS4J.cdDJ/P,N<;h)m$a#h._rAp<<T"Zg$N;o]+q<?&a')87.W_Ho,)FIR<EHAf)Yur$o0QAQVcmB6\gb26\Yt^0iZW:uRZem=9Y<OR^gD+[Y)Y[8,/&dP>Y>V:Bf*iU]]@g,;Ft9RGL*3aa#K9i:Y"($,>eJF^85/Kc-Q0:&]-RiWZM[<KpcMkBBF`t-X0RjL:M+g:%IrnmZQT)Xp\p]p]ZG5r"cj9.AD>PlV7"1L:u/Qd>s:?)ikQEbmDMO#p\X)$8P1f4h<Hkf&0Tk$h;[M\?WL'DK:LOL57]F5F_qAl-(j[o~>
+endstream
+endobj
+24 0 obj
+<<
+/F1 7 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 27 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 9120
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 756.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (4.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (In the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (Tasks:) Tj /F1 10 Tf 0 0 0 rg ( line of ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg ( on your machine, how many processes are running, sleeping, stopped and) Tj T* -3.34 0 Td (zombie? ____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 740.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (5.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Which key sorts ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg ( by memory? Which key quits it? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 710.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (6.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Which ) Tj /F3 10 Tf .639216 .082353 .082353 rg (htop) Tj /F1 10 Tf 0 0 0 rg ( key shows the tree of parents and children? Which one quits?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 680.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (7.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Name two things ) Tj /F3 10 Tf .639216 .082353 .082353 rg (htop) Tj /F1 10 Tf 0 0 0 rg ( offers that plain ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg ( does not at first glance.) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 674.8661 cm
+Q
+q
+1 0 0 1 62.69291 644.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (Part 3: Job control \(25 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 596.8661 cm
+q
+BT 1 0 0 1 0 32 Tm -0.131591 Tw 14 TL /F1 10 Tf 0 0 0 rg (A command you run normally is a ) Tj /F2 10 Tf (foreground job) Tj /F1 10 Tf (: it holds the terminal, so you cannot type until it finishes.) Tj T* 0 Tw (A ) Tj /F2 10 Tf (background job) Tj /F1 10 Tf ( runs while you keep using the prompt. Each job of your shell gets a ) Tj /F2 10 Tf (job number) Tj /F1 10 Tf ( such) Tj T* (as ) Tj /F3 10 Tf .639216 .082353 .082353 rg ([1]) Tj /F1 10 Tf 0 0 0 rg (, which is different from its PID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 411.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 180 481.8898 -20 re f*
+1 1 1 rg
+n 0 160 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 140 481.8898 -20 re f*
+1 1 1 rg
+n 0 120 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 100 481.8898 -20 re f*
+1 1 1 rg
+n 0 80 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 60 481.8898 -20 re f*
+1 1 1 rg
+n 0 40 481.8898 -20 re f*
+.952941 .964706 .980392 rg
+n 0 20 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 164 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Command or key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 164 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (What it does) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 144 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F3 9 Tf .639216 .082353 .082353 rg (command &) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Start the command in the background) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 124 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (jobs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 124 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (List the jobs of this shell) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 104 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (Ctrl+Z) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 104 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Suspend \(pause\) the foreground job. Its state becomes ) Tj /F3 9 Tf .639216 .082353 .082353 rg (T) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 84 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (bg %1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 84 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Resume job 1 in the background) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 64 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (fg %1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 64 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Bring job 1 to the foreground) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (Ctrl+C) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 44 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Terminate the foreground job) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (kill %1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Terminate job number 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+.639216 .082353 .082353 rg
+BT 1 0 0 1 0 3 Tm /F3 9 Tf 12 TL (kill PID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 133.5591 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Terminate the process with that PID) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 180 m 481.8898 180 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 180 l S
+n 481.8898 0 m 481.8898 180 l S
+n 0 160 m 481.8898 160 l S
+n 0 140 m 481.8898 140 l S
+n 0 120 m 481.8898 120 l S
+n 0 100 m 481.8898 100 l S
+n 0 80 m 481.8898 80 l S
+n 0 60 m 481.8898 60 l S
+n 0 40 m 481.8898 40 l S
+n 0 20 m 481.8898 20 l S
+n 127.5591 0 m 127.5591 180 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 403.8661 cm
+Q
+q
+1 0 0 1 62.69291 389.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Step 1. Start two background jobs.) Tj /F1 10 Tf ( The ) Tj /F3 10 Tf .639216 .082353 .082353 rg (&) Tj /F1 10 Tf 0 0 0 rg ( returns your prompt immediately:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 339.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL (sleep 300 &) Tj T* (sleep 400 &) Tj T* (jobs) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 333.8661 cm
+Q
+q
+1 0 0 1 62.69291 319.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Example output \(your PIDs will differ\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 262.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 56 481.8898 -56 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 35.5 Tm /F3 8.5 Tf 11 TL ([1] 2401) Tj T* ([2] 2402) Tj T* ([1]-  Running                 sleep 300 &) Tj T* ([2]+  Running                 sleep 400 &) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 56 m 481.8898 56 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 56 l S
+n 481.8898 0 m 481.8898 56 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 256.8661 cm
+Q
+q
+1 0 0 1 62.69291 228.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F3 10 Tf .639216 .082353 .082353 rg ([1] 2401) Tj /F1 10 Tf 0 0 0 rg ( means job number 1 with PID 2401. The ) Tj /F3 10 Tf .639216 .082353 .082353 rg (+) Tj /F1 10 Tf 0 0 0 rg ( marks the ) Tj /F2 10 Tf (current) Tj /F1 10 Tf ( job \(the most recent one\), the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (-) Tj /F1 10 Tf 0 0 0 rg  T* (the previous one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 209.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Step 2. Suspend a job.) Tj /F1 10 Tf ( Bring job 1 to the foreground, then press ) Tj /F3 10 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 10 Tf 0 0 0 rg ( to pause it:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 159.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL (fg %1) Tj T* (\(now press Ctrl+Z\)) Tj T* (jobs) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 153.8661 cm
+Q
+q
+1 0 0 1 62.69291 139.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Expected output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 71.86614 cm
+q
+.933333 .964706 .933333 rg
+n 0 67 481.8898 -67 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 46.5 Tm /F3 8.5 Tf 11 TL (sleep 300) Tj T* (^Z) Tj T* ([1]+  Stopped                 sleep 300) Tj T* ([1]+  Stopped                 sleep 300) Tj T* ([2]-  Running                 sleep 400 &) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 67 m 481.8898 67 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 67 l S
+n 481.8898 0 m 481.8898 67 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 65.86614 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0.15 0.75 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 119.2629 761.7961 Tm
+(Run top\072 R \137\137\137  S \137\137\137  T \137\137\137  Z \137\137\137) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 320.0929 745.7961 Tm
+(M sorts by memory\054 q quits\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 715.7961 Tm
+(F5 shows the tree\054 F10 quits\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 685.7961 Tm
+(Colored bars\054 and mouse support with scrolling\056) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/Contents 29 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 30 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+29 0 obj
+<<
+/Length 8609
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 770.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Step 3. See the states.) Tj /F1 10 Tf ( Job 1 is stopped \() Tj /F3 10 Tf .639216 .082353 .082353 rg (T) Tj /F1 10 Tf 0 0 0 rg (\) and job 2 is sleeping \() Tj /F3 10 Tf .639216 .082353 .082353 rg (S) Tj /F1 10 Tf 0 0 0 rg (\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 742.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 23 481.8898 -23 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 2.5 Tm /F3 8.5 Tf 11 TL (ps -o pid,stat,cmd -C sleep) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 23 m 481.8898 23 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 23 l S
+n 481.8898 0 m 481.8898 23 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 736.8661 cm
+Q
+q
+1 0 0 1 62.69291 722.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Example output \(your PIDs will differ\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 676.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL (    PID STAT CMD) Tj T* (   2401 T    sleep 300) Tj T* (   2402 S    sleep 400) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 670.8661 cm
+Q
+q
+1 0 0 1 62.69291 656.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Step 4. Resume it in the background:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 617.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 34 481.8898 -34 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F3 8.5 Tf 11 TL (bg %1) Tj T* (jobs) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 34 m 481.8898 34 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 34 l S
+n 481.8898 0 m 481.8898 34 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 611.8661 cm
+Q
+q
+1 0 0 1 62.69291 597.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Expected output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 551.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL ([1]+ sleep 300 &) Tj T* ([1]+  Running                 sleep 300 &) Tj T* ([2]-  Running                 sleep 400 &) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 545.8661 cm
+Q
+q
+1 0 0 1 62.69291 517.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf 0 0 0 rg (Step 5. A busy process.) Tj /F1 10 Tf ( ) Tj /F3 10 Tf .639216 .082353 .082353 rg (yes > /dev/null) Tj /F1 10 Tf 0 0 0 rg ( repeats the letter y forever and keeps one CPU core at full) Tj T* (speed. Start it in the background, look at ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg ( \(it should be at the top of the list\), press ) Tj /F3 10 Tf .639216 .082353 .082353 rg (q) Tj /F1 10 Tf 0 0 0 rg (, and then stop it:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 467.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL (yes > /dev/null &) Tj T* (top) Tj T* (kill %3) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 461.8661 cm
+Q
+q
+1 0 0 1 62.69291 447.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Expected output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 401.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 45 481.8898 -45 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 24.5 Tm /F3 8.5 Tf 11 TL ([3] 2450) Tj T* (\(top: the process yes shows about 100 %CPU, state R\)) Tj T* ([3]+  Terminated              yes > /dev/null) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 45 m 481.8898 45 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 45 l S
+n 481.8898 0 m 481.8898 45 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 395.8661 cm
+Q
+q
+1 0 0 1 62.69291 381.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 14 TL /F2 10 Tf 0 0 0 rg (Step 6. Clean up.) Tj /F1 10 Tf ( Kill the other two jobs and check that none remain:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 342.8661 cm
+q
+.952941 .956863 .964706 rg
+n 0 34 481.8898 -34 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F3 8.5 Tf 11 TL (kill %1 %2) Tj T* (jobs) Tj T* ET
+Q
+q
+1 J
+1 j
+.815686 .831373 .854902 RG
+.5 w
+n 0 34 m 481.8898 34 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 34 l S
+n 481.8898 0 m 481.8898 34 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 336.8661 cm
+Q
+q
+1 0 0 1 62.69291 322.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Expected output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 287.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 34 481.8898 -34 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 13.5 Tm /F3 8.5 Tf 11 TL ([1]-  Terminated              sleep 300) Tj T* ([2]+  Terminated              sleep 400) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 34 m 481.8898 34 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 34 l S
+n 481.8898 0 m 481.8898 34 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 281.8661 cm
+Q
+q
+1 0 0 1 62.69291 267.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Questions:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 248.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (1.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (What does the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (&) Tj /F1 10 Tf 0 0 0 rg ( at the end of a command do? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 232.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (2.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (What is the difference between ) Tj /F3 10 Tf .639216 .082353 .082353 rg (Ctrl+C) Tj /F1 10 Tf 0 0 0 rg ( and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 10 Tf 0 0 0 rg (? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 202.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (3.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Which state letter does ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps) Tj /F1 10 Tf 0 0 0 rg ( show for a job stopped with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 10 Tf 0 0 0 rg (?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 172.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (4.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 18 Tm /F1 10 Tf 14 TL 3.34 0 Td (Which command resumes stopped job number 2 in the background? Which brings it to the) Tj T* -3.34 0 Td (foreground? ____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 156.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (5.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 4 Tm /F1 10 Tf 14 TL 3.34 0 Td (How do you terminate job number 3? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 126.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (6.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td -0.008433 Tw 14 TL /F1 10 Tf 0 0 0 rg (While ) Tj /F3 10 Tf .639216 .082353 .082353 rg (yes > /dev/null) Tj /F1 10 Tf 0 0 0 rg ( runs, which process is at the top of ) Tj /F3 10 Tf .639216 .082353 .082353 rg (top) Tj /F1 10 Tf 0 0 0 rg (, and about how much ) Tj /F3 10 Tf .639216 .082353 .082353 rg (%CPU) Tj /F1 10 Tf 0 0 0 rg ( does it) Tj T* 0 Tw -3.34 0 Td (use? ____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 120.8661 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0.15 0.75 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 290.9329 253.7961 Tm
+(Runs it in the background\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 324.6829 237.7961 Tm
+(Ctrl\053C terminates\073 Ctrl\053Z suspends\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 207.7961 Tm
+(T) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 135.3929 177.7961 Tm
+(bg \0452 \050background\051\054 fg \0452 \050foreground\051\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 248.7729 161.7961 Tm
+(kill \0453) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 103.1529 131.7961 Tm
+(yes\054 about 100\045 CPU\056) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+30 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+31 0 obj
+<<
+/Contents 32 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 24 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+32 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2265
+>>
+stream
+Gb!#]=``=U&:XAWfK)d&1_)tDVJ"=PRQ=/(:6X2m2<,KVJh/5oTou'[s8+EnJ>>V)P`L[]M.L@eM`nf1"dT:5r#s&JBajM&"NG?d&-F8#+I6WUj91JjHiNJ5'Mf9fc)JG/CfC7aS"Jr!G^rcAD+AYp_^Ai:RV=bt4rqQ),Y[bZp`<0H1lC3:3!]$\:3f$u$&96g^LdjGq/_pNJ]SF3ZaN82C5/_"?&>2*$OUe;M9i,FrJ4r_9"9nVH&b8=i6j5%SR;aY`"U.Mh\t\Y@BHD2-8AfQ9Z+;d1sscHh`qjoL+*An#[Z\a`;ukJE]>#+3lGHIp:R.k^FH+S;FP72(E/g.+jkurHLW5gILXse%@8%Yatqr`$<c?.)(QKO"eC)OP7*ba'WtTA_7qOV<JVVLH5-eC$6'A`UWXbhKCan2'qsK'FL]=/U_e<80cIi"YL"F1%sYh.$pcYLq9A1tbsBA_#<hJmVJXIO@;e-?+e`np@I<7j>+WNT*_%pk+H$?/Q8=91('+Z#m`C,8@'uZKR3Ks4AQ,%/&8%$d8V.H$[R\U4rF&PZel9%6!e8b'f%,6>)X9;Tf2tX$<:M`"EiQt5Bo)Q<_-onHdoXN+9#i(rpgPgg$%m%39\5s<6-AcSU@q2"ZiU4V%;$eug56<$H_?TRj#?fjgW<e-B;6o6A(7O$gg6%]<^rrW17%NCc@O4p9\$I>9)-IOka5Za5+6C/^-r#d*R@$:I)g8M7o[h<T<fQB4JI+mn%hY%i6Lp9p1f<HWa)PQWchCElV0N]`&:CUV%a:<Q7,L@=L<[?KEf/fXk<ck_IK24'87&BZp`CB.6b<r*DE@=#5djCXV`#`L5(qseLPb*9[pus:Z!0UrQpeHlFHXoADI9,m]TXWhsgZ44j>4g-_PaZrh=0jXM;=IJ,G1P#?J6^il4?qMVtiakj@j3cI[B[fA]mKo3#2r>%P=<JTO4p<mC0Sk=tD<k7d+XU6(=oYC_!:8\CUN3X7d+Bj&eqiI"DLZf_FpB7"4qH^-o4k3@)C4k".S%i5b74m_A>m$.hifTQjr_*c;+AZ3E)R]^)R!^(&:=6hbhd&'jnEA\"aP-5ri'j1hagN>H-#=6)7]tDiPS`i*h@C"V>CCH<&KVH6d$.R4H^%ZnZ@dc\p3X`4.*Q"gi3!I_G.A[T0$21-8)R7g9AAKSJ\S/b:C%UEFL>",gpMn&a.Qb3o9H8ma;&gm"[GsKo*JYo!6&$1k_e^V-/floZ%!A\l(4Lfhj'&n$6Z#7">.DT&T_+=nrTR1Ae`fBdhXlmA6&,u3Lh4%>Jr9koLntI#POHNS@5:"WRXgVSomj!ql(L'SM&pr;OkupAU(:GD^t#*F9"t:l<b,c8nUe1qVWJ@CI4T5L\qo#J?<jV/g.317?Zis2/].0T3g=4JLT=i+qVs]pR%?,3Gk4J+F`Y-no3E>OloQ2&^.I-=4ahC3)bpVpWhE%Y&M`p$D"K28(_-DBH1YF7VKgTVmn!/\$[-D4f@hjdhkn57F-'ptcBD_LQa[T7#5F12dHQfh_]Y+`"_A/U'+:AuP?[GFJHfS,U)okU<s_m!ep=e[451b=gXWJd;I"2,$IfhQ_/^dsXglFgK='XZ]YPH*l8b=MU.^>@mu?oC,1!+bc-_>0ibk)lW240rHC-#WjkS-go.\EKh?2u+-*q&2H*r0\n.H9&S.0P:FYCg\ZJADoG>$hu'uWCY/T&[=758]g$TH^Kgl"lkD7@X>MSqAWM!2sCT<B6`QBXEVU*/K:`3f\0FVQq\`fcHMQ;>Kt<=Au5q*N<+Bp@#&3"NkS:Xpa!Z#_")4r=9j>NNr(pV4e4;U"9+>$o<;T$_6.ZZ4g_bN>OE]'ELrm.R0s>?."+4gNV1`H"eID]&?jI9VfsZ#,Z\OLu(BCC![ji%tS;HY7!t>sm]H`,JB<$aO$el7!5fL:q.XB6<:>4n!kY9N4\FDK9<:L2qZ5e*B%jYe_tq.S<2'\fiV3CXJOSPOs1:EL,8Nn8"0P[>l'5GhD&XmAeI<;$LOQVskpiBCp57jAFF?i\kq]i([=*odAd%?'Te1]MC-<jV9$L/&jog[8HJNif]#@C>f\)KCVS(oqtYU<l1*.VL8=NVL?4G/3F5J9WMCK!;*g5RTP1p;ig$'L#0\t&PRg&@2slnahY5@et*numnEAG"eK;DjYOl6Ar83Ml*Za!LW^o_L\o^_Gt6g3:%\8eD4U1a<X+\>9eBt6(_p+8D7pk%kN-LCD"A$9Ga$S@h>+5Fh."f8WDO16L(&B:msgXDRF2~>
+endstream
+endobj
+33 0 obj
+<<
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 24 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2037
+>>
+stream
+Gb!#\D/\/e&H88.EU+S!2O6plH?"]4_hrWQ<c%0g@3=34O<lqg@nWsmeS]j7Ng)q'[M1f/!mF+X;g1@pmN*DkOoiHQec3NE^s=g(]V[q3bSEIS`F8HE?Hpd0S5g2/$)X"m]setcI:3)C?)eCAZL55g4(V=tbdVEVEpUJod@3*EG45Xk0?%Z0Dh:"%([t`HO[pa6e*JPk$6c%YlnckWWPR:(WGOAZG[65GK1c5oX2d;lpq\4\:+Y:F.6<DsC[/,QVgqRpGL;&Bb<=i7%hdERF5T6iI"1G!=LBmbMe?Zj>:n[\&L0>Gbf$P'ed#7co_<8M(2:2eU_M52+:C4GW(@)&[cJoM-Eh:UePEPEQ.=:"+"$S=REU;2=h?Y>#jX=(AXZctncC'@15G6paJHs#J5)>a,0qFX+Y/^$:+f8]GQAoEd6eb/00&6p*s&u!7LJo&iA-)lJ)qNr$[>'SA,dgj>!2"`mU?LP]NW89VpbP.&T*T?\]htr`]JG786^Z^0T!a"8Q)WjK<rq)/N9-g`@;Z_FnkorfjUdjL'Am;inroTbGP[N@/2^g4TpE+n0qf8k:_X5fG[/Z)bd3m$JoP1Ba[Jp2/+MJ<-etde)(?p/uru-F+`4r"lct@h1Cn$e1WQ,"_nK4(k&3OVdn.\As?@[a2B/3B2]=Q>P/an.tEr*/D$IKMGYT^ZQ7d_Q/Q&>JRqt\-)$`*1RecfDQ!h4Z(<2'dffm-A[07lOG!=+"Gh)=%f%m9K)1Z['Y2RRnh>t\VJ$Muh,08%ONV_JgK6)%)YK?:[t*9n9rk_A.adH=J_8Q&fEA]dp3M`A:@^@W\!b)<psd,pDrMf+h@b=->jj?5_8&?CKV8rSY4CA4.@hNb$UVE#L/A@)kZ*REaCTf1.ZLon>cY"9:Lo=H^feb6e:t>lRmN\XF8iq13<g$2;eoO8Jp;Zk@7e[#:`",;9:2p2n4IO;M1->>la:%UAXZ#/?@l@6BbHh)Q(:g\f50KE$JuOQEcV8&fK`+:n9/3lJO_MI?GuEo@)\h7pqDD^P+".H?3X*<D?-UifBb8X;Qu6bK>+0N=[_OPqHPltK6-p3NoBdcMLgcaAJgFd6nlL>3fW(nY/Mh`ZE6^EbC$/O*?t]YoI>Gn0VYTbH/<%WK'IPrb8@_>Ar<^S2J&Z8^F*+B_(D)0hT^l=XFgVe@``uCK+uiRU*`5Gq4h$'N<h8P:faP/J7q#>#DgpG'`dQC"[psX!>-:F$UcP="$iqYB*TMqqIpN5JUR[_&:4qM4a\&'T**;*[Z6P:7BlA<5X%$S,*51UoPBRKN^@A]VQ4kZSJ]QdXKZg[3fRH13\0_C3c.'o)4e4l#0/upaqWAP[fRaTq+B,d4Pa:.'^&PdJ>k[VaMMNd<TM_NCbj^)L_6dj2_GGlWuFit5/DK4Eu6,RCgs0X-<9r?d361a:%bVShm)Mi2sc!S?%1RH^J?5\2]"oq%%]3.adl`#DVA20]du,:_=UPLPJm(+mkXmOhE`GUWQ9i$!VhrA@:mtMQJEE/>/5B.gl6W]IX'UiTl""_SV\!'#jS@A[jLb18DmoZ@/.a0#bk_@&l9i*p=SE*HRGs30ZG$@86:qpNk=Z7hW7liK,*J;[EthR@mdfJE:1Lp).YE2Y8<Yk>M-56Y>=ktT#'A>V0.F8L*jVkr(mbjQplk"<eP[\iU.m`rIU**bNjEEnYlkN-Ha@1_X8rtZ5\ncO^PYZ`,%(>aIb+nKa4aF!0Ba"$]"WsW<OE[A;8.1rB5*1&U3@:m^E*:FeA*6s2pke9D<XWiR%#X:t0a*;bl3^VksH*l*l&1&%;u_:_\H3pI;62h8@<jpI7Vli81DD8F:qE&SXX^8)cH/\'$3=!Ug;=,Nq0tL8Q(Ae"O^W;,;+lV(fc4=c/mZI`W5tC%o#o[I7n9FjKfiKFY9>oi2]=&-Xh&DCa9!A=<dKU#/Z8V^6Pm/!o"tQK-;O]\3TO2GFXO#N8[fWN56VNni5@ibT(aXJa*VYfA6^Wp@>8-NE12'iWXK2*5r+YTq>Dh2FRZ2t2-;#&!r;^)lpT~>
+endstream
+endobj
+35 0 obj
+<<
+/Contents 36 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 37 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+36 0 obj
+<<
+/Length 7981
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 513.2307 28.34646 Tm (Page 9) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 770.8661 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 5.5 Tm /F1 8.5 Tf 14 TL (Example output \(sizes and the order of the list may differ\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 680.8661 cm
+q
+.933333 .964706 .933333 rg
+n 0 89 481.8898 -89 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 6 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 68.5 Tm /F3 8.5 Tf 11 TL (12K     data) Tj T* (data/) Tj T* (data/one.txt) Tj T* (data/two.txt) Tj T* (one.txt  two.txt) Tj T* (Filesystem      Size  Used Avail Use% Mounted on) Tj T* (/dev/sda2        98G   31G   63G  33% /) Tj T* ET
+Q
+q
+1 J
+1 j
+.737255 .839216 .737255 RG
+.5 w
+n 0 89 m 481.8898 89 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 89 l S
+n 481.8898 0 m 481.8898 89 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 674.8661 cm
+Q
+q
+1 0 0 1 62.69291 660.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Questions:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 627.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (1.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Why does ) Tj /F3 10 Tf .639216 .082353 .082353 rg (name = "Ali") Tj /F1 10 Tf 0 0 0 rg ( fail, while ) Tj /F3 10 Tf .639216 .082353 .082353 rg (name="Ali") Tj /F1 10 Tf 0 0 0 rg ( works?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 597.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (2.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (What does ) Tj /F3 10 Tf .639216 .082353 .082353 rg ($1) Tj /F1 10 Tf 0 0 0 rg ( contain when you run ) Tj /F3 10 Tf .639216 .082353 .082353 rg (./greet.sh Sara) Tj /F1 10 Tf 0 0 0 rg (?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 581.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (3.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (What does ) Tj /F3 10 Tf .639216 .082353 .082353 rg ($\(date +%H:%M\)) Tj /F1 10 Tf 0 0 0 rg ( do? ____________________________________) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 551.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (4.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (What does ) Tj /F3 10 Tf .639216 .082353 .082353 rg (echo $?) Tj /F1 10 Tf 0 0 0 rg ( print after a successful command? After ) Tj /F3 10 Tf .639216 .082353 .082353 rg (pgrep -x nosuchproc) Tj /F1 10 Tf 0 0 0 rg (?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 545.8661 cm
+Q
+q
+1 0 0 1 62.69291 517.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (5.) Tj ET
+0 0 0 rg
+BT 1 0 0 1 14 18 Tm /F1 10 Tf 14 TL 3.34 0 Td (Which command shows the free disk space in human-readable units?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 487.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (6.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Which command creates a compressed archive ) Tj /F3 10 Tf .639216 .082353 .082353 rg (backup.tar.gz) Tj /F1 10 Tf 0 0 0 rg ( of the folder ) Tj /F3 10 Tf .639216 .082353 .082353 rg (data) Tj /F1 10 Tf 0 0 0 rg (?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 457.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (7.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Which command lists the content of ) Tj /F3 10 Tf .639216 .082353 .082353 rg (backup.tar.gz) Tj /F1 10 Tf 0 0 0 rg ( without extracting it?) Tj T* -3.34 0 Td (____________________________________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 451.8661 cm
+Q
+q
+1 0 0 1 62.69291 421.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (Part 5: Mini challenge \(15 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 387.8661 cm
+q
+BT 1 0 0 1 0 18 Tm -0.025512 Tw 14 TL /F1 10 Tf 0 0 0 rg (Work alone or in pairs. Use your notes and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (man) Tj /F1 10 Tf 0 0 0 rg (, and the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (monitor.sh) Tj /F1 10 Tf 0 0 0 rg ( script you just wrote. Do not look at) Tj T* 0 Tw (the earlier steps.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 368.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 10 Tf 14 TL (Tasks:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 349.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (1.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Start two background jobs: ) Tj /F3 10 Tf .639216 .082353 .082353 rg (sleep 500 &) Tj /F1 10 Tf 0 0 0 rg ( and ) Tj /F3 10 Tf .639216 .082353 .082353 rg (yes > /dev/null &) Tj /F1 10 Tf 0 0 0 rg (. Check them with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (jobs) Tj /F1 10 Tf 0 0 0 rg (.) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 333.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (2.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Use ) Tj /F3 10 Tf .639216 .082353 .082353 rg (ps) Tj /F1 10 Tf 0 0 0 rg ( to find the PID and the state letter of the ) Tj /F3 10 Tf .639216 .082353 .082353 rg (yes) Tj /F1 10 Tf 0 0 0 rg ( process. Write them down.) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 317.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (3.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Run ) Tj /F3 10 Tf .639216 .082353 .082353 rg (./monitor.sh yes) Tj /F1 10 Tf 0 0 0 rg ( and write what it prints.) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 287.8661 cm
+q
+BT 1 0 0 1 3 18 Tm /F1 10 Tf 12 TL 0 0 0 rg (4.) Tj ET
+BT 1 0 0 1 14 18 Tm 3.34 0 Td -0.077512 Tw 14 TL /F1 10 Tf 0 0 0 rg (Bring ) Tj /F3 10 Tf .639216 .082353 .082353 rg (yes) Tj /F1 10 Tf 0 0 0 rg ( to the foreground, suspend it with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 10 Tf 0 0 0 rg (, check that its state is now ) Tj /F3 10 Tf .639216 .082353 .082353 rg (T) Tj /F1 10 Tf 0 0 0 rg (, then send it back to) Tj T* 0 Tw -3.34 0 Td (the background with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (bg) Tj /F1 10 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 271.8661 cm
+q
+BT 1 0 0 1 3 4 Tm /F1 10 Tf 12 TL 0 0 0 rg (5.) Tj ET
+BT 1 0 0 1 14 4 Tm 3.34 0 Td 14 TL /F1 10 Tf 0 0 0 rg (Kill both jobs with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (kill) Tj /F1 10 Tf 0 0 0 rg (. Prove they are gone with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (jobs) Tj /F1 10 Tf 0 0 0 rg ( and with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (./monitor.sh yes) Tj /F1 10 Tf 0 0 0 rg (.) Tj T* -3.34 0 Td ET
+Q
+Q
+q
+1 0 0 1 62.69291 265.8661 cm
+Q
+q
+1 0 0 1 62.69291 237.8661 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F1 10 Tf 0 0 0 rg (When you finish, show your screen to your teacher. ) Tj /F2 10 Tf (Bonus:) Tj /F1 10 Tf ( repeat the exercise with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (htop) Tj /F1 10 Tf 0 0 0 rg (: start ) Tj /F3 10 Tf .639216 .082353 .082353 rg (yes >) Tj T* (/dev/null &) Tj /F1 10 Tf 0 0 0 rg (, find it at the top, and kill it from inside ) Tj /F3 10 Tf .639216 .082353 .082353 rg (htop) Tj /F1 10 Tf 0 0 0 rg ( with ) Tj /F3 10 Tf .639216 .082353 .082353 rg (F9) Tj /F1 10 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0 0.15 0.75 rg
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 632.7961 Tm
+(Spaces make bash read \042name\042 as a command\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 602.7961 Tm
+(Sara) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 238.8529 586.7961 Tm
+(Gives the current time \050hours\072minutes\051\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 556.7961 Tm
+(0 after success\073 1 after pgrep \055x nosuchproc\056) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 522.7961 Tm
+(df \055h) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 492.7961 Tm
+(tar \055czf backup\056tar\056gz data) Tj
+T*
+ET
+BT
+/F1-0 9.5 Tf
+11.4 TL
+ET
+BT
+1 0 0 1 78.69291 462.7961 Tm
+(tar \055tzf backup\056tar\056gz) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+37 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+38 0 obj
+<<
+/Contents 39 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 24 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+39 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1652
+>>
+stream
+Gatm<?#QK-'Re<2\5Le@G8lS\^.G`4eEhM3.M#*eojO=RN:GOI_*Ai.Z;H+!mspD6Yq]'a,n:tUF3^2#mp$A,"^a+`l`L8;T>G88JZ:D0!7co9dqe_>4aT6EN7`0d+m.p.@VG<;p>=o,I"6+]%?m0>l;1;oU?SP8:Tn2Gm02`)I"9=rq`\8k)/,?j8^]U0&pO`C8$V&9q$>FSR!t3^Pn=b#=LMsE&T?<b"'%sSg`l@W1T%`l@@8II9p;=2>So%tcm910V7P&V70fVnU?ENG/0LBrkRM@7(!TTQ,7L_US0bC8oX6MnTjC6p]6TI3Sd"nVVQ$6CPh<ES_ba>Uk-4W6R.@YuLE=*`3/6_^'Sp8aQ=Aj#"^,tC,HFimA>91r@9odm%kFb)e&/al+Oe5#X2p'=SO.4uK!`u62H[aildoP?.[oiN^I?6g4jWr*Hmi.n:lF=1U`d[YR>67m>KK*(k+Bj[B8829(,Go'G,`t<L1BP?OKZOoRK`;Xi$N'Z#.:Q&*@e1ahYcmI_?I#jaMNJ(D'Z<t6pS\"XDOl3'U-8'/"^9-f(']8M<fr6M.3NSTb[%%2K<pU_YJI8>sWH\!sV;31Xm9-#*m_aA[V8I'!Op._F.QA`M(J/hu`<O%"1bPO2V:8Gf^:\_@h=tZ%7+''$')RUnq()706Tf>,TnaYBB18F'r4?0`(kO>Or&^N'>*%>/i[V+ko_;-n)sB79&>#_7u'tf8;l7[$)urdCJtB3BVZd"XE"Uoo_EQRM1'0VR',FBmiBI&k7#@d.X>q@ugk9hr?Hds3mV1VHN3LctW1_8?B68*K%o7JJV_^qu1.7=X'Dl^nLricU-G%2*t#R.QWg$KZ+8[q*R,/!g'KCbaA:;N5N#7X!p`=]bGrThq?pTS[]1&qUuU><$iLhl(o$Ec@m/teDWtK,0Z]rAJS^uo9IGKCP3X$(u])_5[H*Dq'q7"?bZ9?7qYY"F^AeL]t35J?1V>YmiiX[mEB?RfBMk`5iZYe5LWro=qjLtbbFLLRdt^j"k]bir#4sGqZ[8t;G8/q/9a6[P[W+OHl^Aif2pb*A36+bg%<B3oGJDZpI$Z@(tE,;r*.F[UVLLRW@JdgG)PQ\7/p`$a(@NM!#@4B]n5<S.j)VbM:)Uia6LPGfs6$TAq#'5+hVJ#0BYjCXqf+XG4V`A]gLVJEZnWg9M49`?IZc$UQ6G>>JT-8rY#_9'Ai<+Y;5/@+G@PIWtF!X=F]kZ,D_/d4=e_V**Yhi]f#SBd7\JN04;<TV=Mi/(lHj56=#^kn'P.ZAUtn2mu5XJ!reY,bf,#?j!&YJfMJ2`90Zf"2-RSF>p9^5[fnI;s,uI_be:M&pG1g*K\RC/esXADFW\<^f:Vj8E(6r,G_t(1Aa>.akNI-IcA2r``B!+-GGZW=I@+P48pN\$I&rQM/DY=L8=l$2LZiVH*eou8jCL&V<JR[(OAR#R8jcTAC5I[KV4j2gcmfK.U-Yh:BScqqd\%m)Zq>t:B[A4<>,"l*;'Jm!:ngct:a3-QXP3aiSYqQSXQ!^$=L\/6XqiDJ8o\m#p]fiuOhP-Akpt:(\CmClA-YffZ:L8Y^;2Efndk"@jDOGF;PM-E&9u%^U(,o=31TIuO4rSfC[ggd:W2Fui4^:gHOJF]O-@8o!,)<4M9tHE~>
+endstream
+endobj
+40 0 obj
+<<
+/Contents 41 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 24 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+41 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2544
+>>
+stream
+GauHMCN%rs(B*Z.EBj)(G9r\r;(gQHEKY3tFP!Kl"BZKHp_]EX8WLq2>#l4,\*q!t;Nu$\-KR-D&m9V+I@klSMuc!=)X@>V"*hA,dl.IJ-7kHjfU<8-\+"]`o]K)"a.jSpc)n0bN^Z2%n?]X%(Q<Z_a48tU3B+bG1s:&ZHolu@[n0o__)H<NZS[BFIK7q:>fng2\V)gnDFD^94FtIA=F<WUG$!0VD<@7mq^Z"Jf*i'tkEU7iH1R&3elp:&=7]\K5`7/1N3*n4>0$-R]$iSbH@X5iFPARP)/,?#fQ4FIe#g0;2T#"!H,`D*1UniXaFo(F9X7JA\*T\%qt72;/j2aZ9Soqfd7FpUrK>s.\Y#HB#qB3FmP1dM+%:qns%pil0nGBJJ<8s"i$nGH"<oC[Pn_#Tf^Q0H^<S*fjPU9UP[HS7@9=cg)Z1`qa;Fr^!jDDK^63B@`iS4p73WV*QkpAO(2HqV=N@LNi/8NiB`m]\X<%0Wj7WVOog%UN$oA<>E<cFP"=n@mAVo%Fag.h`\t6Xnm8iWJetl=NDg0uS<*%i$7F\;_cb`Z".uS'[39*loIP5c@j(?h#2&EU@E&#U"drMPW-U#blR)<!44c"3lS-nNEoe%kGH.BI$#$#19/n;uG/AT&9Y_ZEl`Als\!iE"j)GE/'@@$l=DonFn2\DRgr]I&?bl*J$?e3%?d.gYWatF;Y"sf](*#s+m91L!Ck9DfYVZMeBL[!D.bMY1pb`?/#KDT3C)K,q&(O^:,7)89*KX.cJN!m2Bh^FU'RiuZ,%sG#HCq$#-&mGOmd@/\F>(m0b:,%UH]DaUf6^X`6T"Z`X8T9SK06s7UTE)4udNiH-Z<:2Y!"V0_K0=$8gV]A@OEQ<W,[^52GfWr*BH<aD1r4Vt6H0'GN-O"RG/U<Z>bNXq:F?9KH'2N15bs@@WkVBR'oOF.M.],kY"gfu=!i8%@;Pr@fpsl#6L>g6C?Ncq3pqq!"A=pAd"qAO38G`p8k^"Z_/7'?PIA?XNA1'g`*b2t%7.e8i7St3'ja;a.R_@B5]VQ2HSX]$n6)$1UESr_Tg('l*.+/sq]E'8kKpT&BCK][5mQU`)I5d>pXarM;$6MV<WWV+:_+S\ktW39;prf6,>rq-o<h3C1_GoA(&9kqoU@,.ppK,I'f:M&TdOp@fK8Qsf9kgVSdat/WBK]lku5)Iqsq6p3RuWkZ^U"knctlj].T0J+I%d^X;F8j+qaC6.$6#h/_(@9IX'=((_kU)kT4$*K#S&h+oguiC2h&<`Rf8n(,9"*-.Ml4[LiWP`2t4@;XkqLeDY8jl*!@!AiusmcZ-$e;kMK:Eh3L5DLbn[B/cjQmI%(G\gl)JRPg@orH_]h`Scgb-M`g?,4;L',f.pD6,MhEjKTUWI(W?^A,>+_!P^10fd.o<AJ=t*_?uKB*1?WKMr.k0/<%4Fa/(Ro-A@O'<_;pl8L\n,dV6o!J:eajed57N"6ATL2R<5B$LC@=aZnrm(Ju4'2Z&m:[/Y_38"U^tL@1o8m#HdroRjM[`KCQ#g=S;"pjE0CCk,RYX"[G%[gGWq<JIe@7*krLC!H#IHdM]$4_WoT(bK/7_s)]V]#nPaKGZV)'>]n;A&X]e'f#VD<1ZWE[530R1W&L#(DR2J0?`_ka-/SCH>`oW[/!W$3A6c'TW$:d'LT$I#H_lfWLUB#../A3HqG+371mP]XXY?@'U3FQC"RI6lVB\)>VQNlOC&<`Cu_enaDo-r<emq8I=h,jc+LZ,We_ldU;g\93YbF61s%)JTX:_W%k1i*lYi\eD*Oqh,!*KQ>GX/p,jcp.m8ukfJ9If2+LE!Qmc-L%)j&`U5UkLnoKB`A+f):'hPRLT"Rk@[KYB4=C'ZBN<<`XH`D%l*o[DhOkqQ/0+)5K@L7:?1A=N'bqF&GGa`&L60n5Qq1H#U/c=N.;lhk\UIT=SiYGX!e]`Zam\pO0R'ph'??qg@?\TMT\X_6el.n6Tp@.haNADnk/<?#\`?7@;!klFen1eQQifdj'?M`Lj#4,4`,4Q+K\EQE5_.cfjcT9hYn"`d&GOpTJ5o]kN-Bi$Q7Kq?rA&S%`K%>+;7E#Q"9e%EWX[X19Z`T[d;OllT$NsXgZRc9upJ"!suGXW9$?D`.A/[7rhO[PsXmh6WopJPWcdAa7L5t>+Uh(^]C7uNoM<T&hbW$m9,c,@ukXJH)%-eb?j,'?!5e>PNN20KKJ[CKemD$0:VoiuU`gpLe+9-onaHR9N+LU3j:pL&kcYj!dT]2s[sb>t/C2aTZH8^,d&"iGZ/I#0/%/^s1PZ)6Y_Kkt2f3bhAV[FlDM#qn4+)+V%Z<G*@6-IZ>"auMdras4s;PP;.+21EMo+-/8)+R;;akh$Z1oGi4\S+-=$7jr!*=IQY+ijTUSeI?s$\pj+RhEJF?`8bFcF_6Esp*5/Do7eF*j4mW>FF5sKDs[432c1U#FRJ>)YL,d97@e*mOJm;CKR@pt*"5Zo=+oo)UdfuRi<NU[T%+c9e[A8[2iC,bLH#hYTI9lWr.n)NZpsqip97=lG90-7LV5n_M@GUF%p:A>%K~>
+endstream
+endobj
+42 0 obj
+<<
+/Annots [ 43 0 R 44 0 R 45 0 R 46 0 R 47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R ]
+/Contents 54 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/G3 55 0 R
+>>
+/Font <<
+/F1 7 0 R
+/F1-0 56 0 R
+/F2 9 0 R
+/F3 10 0 R
+/F4 57 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+43 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 506.8661 0 ]
+/Rect [ 62.69291 662.4911 246.0739 676.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 506.8661 0 ]
+/Rect [ 62.69291 621.7411 106.2169 633.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 506.8661 0 ]
+/Rect [ 62.69291 589.7411 106.2169 601.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 506.8661 0 ]
+/Rect [ 62.69291 557.7411 106.2169 569.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+47 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 506.8661 0 ]
+/Rect [ 62.69291 525.7411 106.2169 537.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+48 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 506.8661 0 ]
+/Rect [ 62.69291 493.7411 106.2169 505.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+49 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 170.8661 0 ]
+/Rect [ 62.69291 449.4911 234.4909 463.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+50 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 170.8661 0 ]
+/Rect [ 62.69291 408.7411 106.2169 420.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+51 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 170.8661 0 ]
+/Rect [ 62.69291 364.7411 106.2169 376.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+52 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 170.8661 0 ]
+/Rect [ 62.69291 320.7411 106.2169 332.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+53 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 4 0 R /XYZ 62.69291 170.8661 0 ]
+/Rect [ 62.69291 276.7411 106.2169 288.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+54 0 obj
+<<
+/Length 9718
+>>
+stream
+q
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 508.7827 28.34646 Tm (Page 12) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 766.8661 cm
+q
+BT 1 0 0 1 0 4 Tm 18 TL /F2 14 Tf .043137 .32549 .580392 rg (Answer sheet: Lab 3, Processes, Jobs and Scripts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 746.8661 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (Name: ______________________ Group: ________ Date: ______________) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 680.8661 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 46 Tm /F1 10 Tf 14 TL (All the questions of this worksheet in one place. Write your answers in the right-hand column. Click a) Tj T* (reference \(or look for the part number\) to go back to the section. For the homework questions, also copy) Tj T* (your answers into your submission file. Your numbers \(PIDs, sizes\) will differ from the examples, and that) Tj T* (is fine.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 62.69291 660.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 183.381 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Part 0: Revision and setup \(10 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 475.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 180 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 164 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 164 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 164 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 144 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 0, Q 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 144 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Write the word ) Tj /F3 9 Tf .639216 .082353 .082353 rg (hi) Tj /F1 9 Tf 0 0 0 rg ( into a new file ) Tj /F3 9 Tf .639216 .082353 .082353 rg (a.txt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 132 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 112 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 0, Q 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 112 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Add the word ) Tj /F3 9 Tf .639216 .082353 .082353 rg (bye) Tj /F1 9 Tf 0 0 0 rg ( to the end of ) Tj /F3 9 Tf .639216 .082353 .082353 rg (a.txt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 100 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 80 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 0, Q 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 68 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Count how many lines of ) Tj /F3 9 Tf .639216 .082353 .082353 rg (log.txt) Tj /F1 9 Tf 0 0 0 rg ( contain) Tj T* (ERROR, with one command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 68 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 48 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 0, Q 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 48 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Make a file ) Tj /F3 9 Tf .639216 .082353 .082353 rg (run.sh) Tj /F1 9 Tf 0 0 0 rg ( runnable, then run it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 36 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 16 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 0, Q 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 16 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (Show how many items are in ) Tj /F3 9 Tf .639216 .082353 .082353 rg (/etc) Tj /F1 9 Tf 0 0 0 rg ( using a pipe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 180 m 481.8898 180 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 180 l S
+n 481.8898 0 m 481.8898 180 l S
+n 0 160 m 481.8898 160 l S
+n 0 128 m 481.8898 128 l S
+n 0 96 m 481.8898 96 l S
+n 0 64 m 481.8898 64 l S
+n 0 32 m 481.8898 32 l S
+n 79.37008 0 m 79.37008 180 l S
+n 283.4646 0 m 283.4646 180 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 467.8661 cm
+Q
+q
+1 0 0 1 62.69291 447.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 171.798 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Part 1: Process lifecycle \(15 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 246.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 196 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 180 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 180 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 180 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 160 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 1, Q 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 136 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (In the ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps -f) Tj /F1 9 Tf 0 0 0 rg ( output, how does the PPID of the) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (ps) Tj /F1 9 Tf 0 0 0 rg ( command compare with the PID of your) Tj T* (shell?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 136 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 116 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 1, Q 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 116 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Which program is PID 1 on Ubuntu?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 92 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 72 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 1, Q 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 48 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (What do we call a process that has finished but) Tj T* (whose parent has not yet read its exit status?) Tj T* (Which letter does it show?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 48 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 1, Q 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 16 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (What does the state letter ) Tj /F3 9 Tf .639216 .082353 .082353 rg (S) Tj /F1 9 Tf 0 0 0 rg ( mean, and why are) Tj T* (most processes in this state?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 196 m 481.8898 196 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 196 l S
+n 481.8898 0 m 481.8898 196 l S
+n 0 176 m 481.8898 176 l S
+n 0 132 m 481.8898 132 l S
+n 0 88 m 481.8898 88 l S
+n 0 44 m 481.8898 44 l S
+n 79.37008 0 m 79.37008 196 l S
+n 283.4646 0 m 283.4646 196 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 238.8661 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 345.1575 622.5161 cm
+q
+BT
+1 0 0 1 0 1.35 Tm
+10.35 TL
+/F1-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(echo hi \076 a\056txt) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 590.5161 cm
+q
+BT
+1 0 0 1 0 1.35 Tm
+10.35 TL
+/F1-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(echo bye \076) Tj
+(\076 a\056txt) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 558.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(grep \055c ERROR log\056txt) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 526.5161 cm
+q
+BT
+1 0 0 1 0 1.35 Tm
+10.35 TL
+/F1-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(chmod \053x run\056sh \046) Tj
+(\046 \056\057run\056sh) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 494.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(ls \057etc \174 wc \055l) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 399.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(The PPID of ps is equal to the PID of my shell) Tj
+T*
+(\050bash is its parent\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 365.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(systemd) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 321.5161 cm
+q
+BT
+1 0 0 1 0 1.35 Tm
+10.35 TL
+/F1-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(A zombie process\054 letter Z \050) Tj
+(\074) Tj
+(defunct) Tj
+(\076) Tj
+(\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 256.8161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 22.05 Tm
+/F1-0 9 Tf
+10.35 TL
+(Sleeping\056 Most processes are waiting for an) Tj
+T*
+(event \050key press\054 timer\054 network\051\054 so they do) Tj
+T*
+(not need the CPU\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+Q
+q
+0.0 0.0 595.91998 841.91998 re
+W
+n
+0.23999999 0 0 -0.23999999 0 841.91998 cm
+q
+0 0 2483.3496 3508.3496 re
+W*
+n
+q
+3.125 0 0 3.125 0 0 cm
+0 0.149 0.749 RG
+0 0.149 0.749 rg
+/G3 gs
+BT
+/F4 13.3299999 Tf
+1 0 0 -1 136.234375 116 Tm
+(\0006) Tj
+8.8897552 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000\134) Tj
+6.6640625 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000G) Tj
+7.4124756 0 Td
+(\000\003) Tj
+3.7029877 0 Td
+(\0000) Tj
+11.1024323 0 Td
+(\000R) Tj
+7.4124756 0 Td
+(\000K) Tj
+7.4124756 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000P) Tj
+11.1024323 0 Td
+(\000H) Tj
+7.4124756 0 Td
+(\000G) Tj
+7.4124756 0 Td
+(\000\003) Tj
+3.7029877 0 Td
+(\0001) Tj
+9.6251526 0 Td
+(\000D) Tj
+7.4124756 0 Td
+(\000G) Tj
+7.4124756 0 Td
+(\000K) Tj
+7.4124756 0 Td
+(\000L) Tj
+2.9610901 0 Td
+(\000U) Tj
+ET
+BT
+/F4 13.3299999 Tf
+1 0 0 -1 363.76563 116 Tm
+(\000\024) Tj
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+55 0 obj
+<<
+/ca 1
+/BM /Normal
+>>
+endobj
+56 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+57 0 obj
+<<
+/Type /Font
+/Subtype /Type0
+/BaseFont /AAAAAA+LiberationSans
+/Encoding /Identity-H
+/DescendantFonts [ 58 0 R ]
+/ToUnicode 61 0 R
+>>
+endobj
+58 0 obj
+<<
+/Type /Font
+/FontDescriptor 59 0 R
+/BaseFont /AAAAAA+LiberationSans
+/Subtype /CIDFontType2
+/CIDToGIDMap /Identity
+/CIDSystemInfo <<
+/Registry (Adobe)
+/Ordering (Identity)
+/Supplement 0
+>>
+/W [ 0 [ 750 0 0 277.83203 ] 20 [ 556.15234 ] 48 [ 833.00781 722.16797 ] 54 [ 666.99219 ] 68 75 556.15234 76 [ 222.16797 0 0 0 833.00781 0 556.15234 0 0 333.00781 ] ]
+/DW 500
+>>
+endobj
+59 0 obj
+<<
+/Type /FontDescriptor
+/FontName /AAAAAA+LiberationSans
+/Flags 4
+/Ascent 905.27344
+/Descent -211.91406
+/StemV 45.898438
+/CapHeight -687.98828
+/ItalicAngle 0
+/FontBBox [ -543.94531 -303.22266 1301.75781 979.98047 ]
+/FontFile2 60 0 R
+>>
+endobj
+60 0 obj
+<<
+/Length1 8420
+/Filter /FlateDecode
+/Length 5269
+>>
+stream
+xú•XxT’µ˛◊yÃ#Øô…Ûê	ÃN&Ä'!è!@ ôÅd∆`&	¡ô d®dd‚µ|bAã‹¢®‹+≠Ç ;Ä%¯®—⁄á*Ωµıªm-i≈ﬁ∂J„µZΩ∆dÓ=g&!"µ~Ì⁄Ûù≥˜z¸{Ìµ÷ﬁ{æêÅ./n,≠∏ıÓ=nÄæ ºÍ⁄HîøJ∞ Ù)Ä;W›–)_˛´∫œ √BÄ€≤:∫Ê⁄€"ﬂµi`<∂&ãBÇ¿˚ ¨kÆŸ∏˙Ã™Cı@÷I =∑Ω-“öä≠†0ÄÈÌÌmëÙù¸Ø ö†∞˝⁄Œõ™Oˆ ¸LÄ:ØÈXY©‡n¬µëõ¢¸I˛,Äœ»Î#◊∂M∏µÍ@8–c—éXgºª *–‰—m—°g.[ òﬁ¯j <L‡`≈„‡°≠}95`	ÆÇ¨(≈U ∑è Ä¿Cß¯ãÊEà „‹·E®N96¯ùœnNYß#é•Â:á∑€y§`mãeŒ«pòt¡èΩˇ˚∞ˆ~˚ñ©πÉﬂ˙f :„[ÄÓ]Çx·	⁄µåÿo˛gXÕeöD.’ p		?ŒS˘º∆jx!c£¯Û·zrÁ“ë0Ë•3ü ¬,q≥k^ÈÒ ≤ìë»ÜÄ( 	V=N2 ±çà†kq-:∞„q›æWËíV¥üóƒﬂπX˚RL∆íÎk∂˙ÆëJ£mÔ7Æ[oÔÛMz;ƒíh¬á¬á¢Go—±Õ∞’ úYWı+¸ö$ƒ∞Á_G˘˙d8Äßƒ·©˘‚R,ˇgÑÆ”_z¡¯~˙ÓΩ`˛-#∫#<.…ª(>¥Ω #öµj¥3ÊÏJˆ	pS≤œ!Îí}”0=Ÿ∆Ëà»GA≤oÄvV,ƒZ¨D6 ÇN¨E÷ÎıΩö?ñ‰ ®¿Tîc**11¨B÷£U◊ëQ˘¢XÚ(Z⁄∞◊„D∞·Ë÷`-÷`≠.πmhÖåV]3´–Å(6bÉÆ’éN»òåUò¢˚XÜrîA∆eË@÷‡¥AFµæW£˙Û¸åS!#Eó}5^d›ÕèZ›æ2`=Va* ûO‚‚f‰`£˛¸bg!7qÌnÛæÚ‚ˇg)qæ‚^ƒaÏ˝Çhnpºó}<≠˜¡∂ØÄ=Å…ﬁNÏ∆=WoÓ¿6Ï√±1º0÷a#æÖÉË≈ì M$7æè´ì“_„µãC—ÔË5<àßp5ƒq\çG ÓÓC<»5`=˜ø∑„^Ï≈„¥€ı[u-√
+‹ûXÅ6t\ ⁄ç¯6nF◊yñ∏9˛W§~w‡^l«.¨≈u‚IX>üˇ”Ñ? }¯Mºƒ;$û¡≥∫…Ê[c-øé˚.«}¿XÉ°ˇ∏m¸ºØàÊøLÜÕB;≤Ö◊µäˇ|xÓ¿Øq œa/ﬁòÁÑô< ™BÕMæÁìŸp–<Ú¬ÕÜõf°âf¬≠…·%#˝˘8	ﬁ‘7DááCî≤xê‰A˙80ŸÒ°≤„¸ó8>´éñÅMúe`Ò@À¿ˆÅ√bÍªg'8ﬁ˘Ωﬂa˘=yÔœu¸ÆﬂÔx£ˇLˇ@?ÔÌwO˜˜˚%«_Œ≈ÁËèMÔ◊æ◊ÙÁ
+4˝Èèl˙ÔZ4˝q«€óûi:C|”o/Âõ~√«ñ_8~¡ÈÔO$ªˇçWË≈æ9éóEéæ7Ÿ?AÅﬁhoW/ﬂÔÛ∆{3+¸é„û„ãèwﬂt¸Ò„áè•ÔRÙ»ﬁ#Ïo9B;û%ˆ,Yû%ìÂ®ÁË¿QæãÌ`c}Ï4„K{s{±C\ﬂ°”á∏“ÉûÉ‹„OSﬂÅ”∏≈˚∑ÔÁJ˜wÏi|ø∞ÁëBG‡ÍÿE/Ì¢]˛ÒéávÊ9,;;7Ì‹æ3æS,{¿˚ ◊ı E∑wmÁvlßæÌß∑sãÔkπØ„>˛n‹Ò¯]tÁÂéŒò«9:÷œq¨˜W:ÚIjÁñöånæ…¿«·@ë£%P‰∏ _ÓX÷\Îhˆó;≤*2õD‚õÑ
+æÈû“¯9¸B˛˛V^®è{[Î9o}ÂLø∑ﬁ5ŸˇFÄ¯eG≠ø“qôø“qÿOg¸~ÆÀOπ9M6≤4Y+,M°â@á≈ci±l≤K©e±•√≤›r∆∑=ñMñﬂZÍ %ëziGœíFU≠Î5∆Íò1∞å—Êj‘ûﬁ˙ffÿ¬–‘º,ÿCtËÆm€0|´h≤¯Pkm2Ø÷Èj2Î¯û\Ã≈:cù◊´Q¢ÉNUç≈¥i#5!”{§∆Th˙±ŒòJjÁıà©±Nä≈:ÎÏåu∆hE,÷ã!Sc1R°íäòöƒEÍT’1ÍäXgbäXlE,£X,ñúNZÔeÀöC¡¶%çıÅ≈ãÆXXw˘Ç⁄À¸æöÍ˘ÛºûπóŒô=´jÊåÈïÂe•SKä'O*r*ù)€fµd§ß¶òMFÉ(°Xfˆ1ﬁ%€¸≈ßDjKäeü‘^SRÏS¸a&GdÊ3°H©≠’YJÑ…aôEò√3oDf´/–Ù&4Ω£ödïÁ`é6Ö"≥S5ä‹KÕıAEf€jîêÃŒÈ˝+ÙæP§“kîê”YR,Î^iﬁ >Êø°Ω€Æ))¶û‘îj•∫-•§=)©’JujI1ÿd%⁄CìÁíﬁ·&˚fıp0•k”2ﬁÂã¥≤@}–Wcw:C%≈XÜR£ãP≠C2C53ÍêÚZÕulï{ä˚∫ÔÎµbeXMkUZ#W	ïwÛæÓÓ{òMeSî6ÂÊ≥RI±Øç+5>¶j®u£Û‘ùüíòË≤*r˜«`VŒΩˇEN$…1∏¨CÎ2ÆöQC–©ë›Ø¯√››~Eˆwáª#ΩÒÆïälU∫{““∫£æ∞Ã2äÙ∆ü€jg˛˚BÃnßY°‰“˝u,´~Yêq.ø‹aºãÒ.è‚úiw⁄FuOf¨f-¬NßÜ≠Ω^¨,)v≤Æ˙`b,c•˝º•jàqaM“7"…i“$]#íQÛ∞‚,)Ækv3¡µ†UÒ≠eﬁ≠÷µí…ëuZb+À¯õ›©tg⁄‰™“êÆ+3ﬁµ†u≠Ãƒ"f–¨∆0°H3È∂ÍÉåø%^ÁÏ›L(≤e Uä\U™·¯_8˘ª°]b]+ÂíbV´&
+aIêykdÛFíÛıîï˙_$Ã(º∂FO&+U¢,[ô?ö]Õ-ﬂ⁄∆†ní4cŸ’·UI+VÍ”˜ïÏÎ◊$\–∞î˙‡	∏„˝=”d˚Q7¶!T£)ÁV_‰Î∂Æfé∞Ωï…·’r–Ódﬁ£HH	∂Ö¥≤S¨lJø]/éê^+KÇuçJ]}spf“ëÑ@É\æ`î†=√D3πLrê≥Û!&∏¨Lt…~&∏î˘sò‡bFóâ]VfHpµ¬ù?Gí#⁄lJ?õ"˚⁄jíz⁄¯†¢VN’µ#hm»(\]kwÜú	*)Êò‡íì3—e“ÇZ;"‚]2\&∆π™kuñKI+z9®¥)!•]fﬁ@P[õ= …`Ë1OÊj…FcÇURÃ‡¨[2:–Ç…¸™}lpŸe˙xtX{Åx¡àXÓ6)uç›∏í„\¥ˆŒ¥Ÿı≥@€–ä?¢»VŸüÿ–›=^Ø∂ô€gi  Ç÷n•18G◊Æk~√~≥6W&Í®n…¸í‚Û{⁄Rﬂ„•-çÕ¡V@ﬁ≤$xÑ#Æ:<?‘SH[ÍÉ'd¿´s9ç´1µÅ¨4§Ü‡Œ§Î€OxÅ.]*Ë}º™ó†ÛL#<¬™^.¡≥&&*“'ÚÇ√™^!!ÒéhX’kJ∫tûN=–BÊMΩ&ØŸõ∆•sˆ“XGDØÈ9ÃÑ£iîNˆû.Æ∫Ag˜RWèŸkOht¡LﬁÑá[öŒO›‘<öÜt≤ÎœP(4_£íbü‘Æ‘i◊äOn’
+Â÷P{w8§m6‰2Œ≈81RÊÇq ‹‚i,EiõœRï˘ﬂ£Ò=	æA„ï˘årÈˇÕªW`§U¿≤†S±29ˇ5{∑ıúñ©êZR‹m}∑úˆMB¨7Éáo:gyo6âº ûS•ßlôTUes€‹ÂeYNõ3ÀÊ¥ù⁄Y»ü7∂I¨Ã˛§}Q⁄q3R†z≥«•¶âÇ¿&uÜ ¡£⁄‡ñ<nw©[Cµπ›ÂeÓJßM¨tπmŒú=¥f¯∫‚;tÂnaŒ;ﬁîvk∏ON‹å|jH»∑¶g‰gÿ˘)≈¬√òÕgdÓ(†;(Z@≠TS@”
+H.†Ï˙®ÄN–´¥OWË,†p-—¨$–ö≥∫¯XÌ‘≈›æPó}T@oÍ¢;«‡&@à[uìúP@3Œ–Îc∞@©#@œè ’ç –Ÿ¨Æ‚¢˙¸ﬁÚË˛£Äå+ñÎ‘¢?ØK“Ü$%Ö_úóå¬ìÁˆ∏›6w2°n=¸N€¥#)TJ≤)67M†ºπ4É‹6q©π|“Œªá∑œtÚ¬ÅA∫1€e0πÕ˝ò?∏g«—∂œΩ|ﬂÅı/~æD‹¸yÈÏ{&L~"áˇŸgõ9eq3“ñ"%%›(b∫h…H%oÇò)[®œBÃB{-‘e°®Ö¬
+XH∂–®„∏uèG
+0QÑŒGã*mnõ0k(C¸ñ˚,Ì†¿"O~7÷æ‰˜Ë~,èø/|*ÓB	Ó˜:“0æ@…5àbnÑ“©i÷¨‹⁄i°¥µiº%çîﬁ¯ﬁ™¨‹Zø≤TY≠È
+•	i
+?nú‹ÍO°ÒT7ûxå'≥8~ú¿õ[Ba5®∆@>˜ÚÂÀUHwÀ
+=a™-UU-+ñ/WıÂçYeNôü1Å‹”+ßMÂ&MÂ+ß:+rÛåSIôh»…û@yD·”·7Üﬂj8!ü>z‚5œÜ«¬Oj≠§‚>vø‡xÊ·˝G|∑ø2oÛk™t◊˜I´]õn‹tãoÈÃ¢\◊ÂÀn^¸Ï´ﬂÏqF€¢Ûöf´á:k…p∏2˛æAAÓ˜.ïßL1s2,Syﬁíì/TîèóÍC„seÿåSÍCF£û≤dtdp©|FÜÕñŸ¨(Ñê€WA{+hGuUP¥Ç¬®†2ù9¶Ù¥∏Ëõø¥e≈ÚÎlôU•zt4Êÿ∏hë'UNõÓ° iE DÉqR¶≥"7«ñùÎÆòëcP&MR2hR≈\∫îå\Nv.=ˆƒæ∑ˇˆ◊ËM◊ßæ0ïÓ<˘”KfÁ;k.k]f0¯é7Øz8ÙÉMw¯[≤ÓzÍòAò}ÁÜÜf>ﬂ3<5PoåZ◊Fo]sOÛ£ç!Å+k≠ÜµØ‹K„ÔÛ‚I‰b"ñzÀ«##√íg∞
+ïÃú ï7ô‰@»dÂÛ!>wG!E…QHÒBÍ/§æBJÏ∫ëUkU y<c ÿ]^Ê  e"g≥jwO≤πmŸy T™$mù”KÁ++æ}Û©óÈ˛[ˆUp‹1√Aﬁ8Ù´õÓŸ››˝o[6>”ﬁLŸ$q”õWn§ó≥ˆO∑v^B—w^}ÛÃ[?~-ôaIXÑLå√ç^ñÕ`§•mº=ﬂ` ?ÅP˙8 ∆ç3[,πÅê≈jÊ!sÓi;ıŸiØùvÿ©ÀNQ;ÖÌ∞SôùÆª0£Zµî&{_*rm53Ú8ß∂‘L∑lÀô§W∑ë≤ﬁy˝∂qèEÜü˙`pOÙˆsñ˜‹±€@ü<˜ìµ%q– ß4ö0Ù≤‘˝Ù£áwÉp?¿ˇE<		aÔÏõ-”dÃ4éÀœ¯LcüÒ÷”˘‘óO,ü>–üÒ|ÍœßQÊﬁ|äÊ”Ëπ∏a√Üƒ:‹ôUc”S^Fs…≠Uùbõñÿç⁄ÅcÀ6È“YO|É=˘Ï%·¶Mªè3øy›™√?*ÂûŸ–1ç=4tªxr¯∂KoOß}Ω¶K≈ì˙Õ∫ﬁ[ÀçìY¥9Ñ∆!n¶~3ù1Süôòô7Sóô¢frò	f˙`åhØôvòi±.Z~·aü\Ñ'y•Íu•;á∑πm˜;vLî¸¨_ò5¯Cêˆµ‹†ã0ÖnÛ∆•)Ä”Ïî3MfŸ¨^R‡
+Ñ
+¨í99B îcM≥8Õ»iU©N%èˆÄ*YTzO•3*=Ø“”*mUÈï:Tö≠KSUZ˜ûJØÎ‚√∫xìJÀTZ¨í]•Aït„QÖù*%&PuA•èT˙ıÙ&ïÆViö.≤®T5®ÀûWiØnŸ©C◊ç∏ñ™Oêò~üÓWBj◊AO´ƒıÈñ;T
+kyS©L•Rï†íiÙ∆lπ»u:ˆBΩn]ÏæŸû—ΩØûørmôU#˜nQ≤∞¶MrO‡Ú‹z…%_:;!Á±4ª˚®· q<«œ⁄uÕ-€¯ôè_∑Ô°#K£7‹¡=ÛËMlÔ–6æÒ≈Kƒ‚™≈±ÊïW_>Ú∫Vëèﬁt¯ﬂá∂%Œ3aº∞)»E≠∑ÿfHÖyí)C?ƒ≤µClØD;$Íí(*QX¢ÄDeùëF´mt√è˛$+ó<¡2˘ÑØ˙n∆ˆós“ªü˛˘≈ª}l€÷á˛c+7a¯Ïü…I6Ælx`¯w˝ØøÒõ_æuâz‰∂ãê≈k5deiŸ9CäU∞ œÿÎøºÃ≠≈*7GèQ^N">˜ò5∫∫–U8'z?wCwØkÎÍîoßº|lË$‚ï¸Á¬,‰“Yo<Àd±e¶òÕº%SêÚLYñ¨<õŸ1Ç˝Aânó®S¢Vâ$ö/—4â
+% îàìË#âŒJÙüΩ"—1âˆI4VÈ˝\]M¬‡ócv}•¡X}bÌïhßDwé$dâD5zNdâ≤%$˙@¢~âﬁîËUÈkÈœËóºÕI˝QÂQÕQµQÃ±:\`ıçîJ@¢Râ¨:s‰ü™^/-_ﬁ@_¯K˙•ç‘r°ˆ?∞H€…5zÁh'ﬂƒIïπÓ
+ë;kó7#ÀM‹KóWM}j•m∏±Ô¨ò±ê˜ü˚ﬁp∏∫s€ï©˜>QÖ °ì~õ˛Ægááˆ7ˇ≠•=
+endstream
+endobj
+61 0 obj
+<<
+/Filter /FlateDecode
+/Length 299
+>>
+stream
+xú]ë…j√0ÜÔzä9&á y…R0Ü÷¡‡CÍÊliÏ
+jY» ¡o_§IRËAﬂ,ˇåfx’ú£=7À=⁄(áÀ|u°«Qñ§†¥Ù7ä∑ú:Àx’ú€uÒ85fòYQ Oı‚›
+õg5˜∏e¸›)t⁄å∞πTÌñÒˆjÌNh<Vñ†p`ºzÌÏ[7!ò∂kØ˝∫ªTÌ_ƒ◊j“»	u#gÖãÌ$∫Œå»
+!Ñ(°®Î∫.ıœ¢¨~êﬂùã—Y	Ö©(%y§,âî"Ì≥H9˘‰€¢3QJTÌ#S¢äË)ˆs´ú›˚x¥ùâ{È‰§õâN$üìÒÖå§{8›tI)|9¨Ê1Oyuçè˚ã3””+∂≥Y·¸âéóË
+endstream
+endobj
+62 0 obj
+<<
+/Annots [ 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R 69 0 R 70 0 R 71 0 R 72 0 R 73 0 R 74 0 R 75 0 R 76 0 R 77 0 R ]
+/Contents 78 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 79 0 R
+/F2 9 0 R
+/F2-0 80 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+63 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 772.4911 365.8639 786.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+64 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 731.7411 106.2169 743.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+65 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 687.7411 106.2169 699.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+66 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 643.7411 106.2169 655.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+67 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 599.7411 106.2169 611.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+68 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 555.7411 106.2169 567.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+69 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 511.7411 106.2169 523.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+70 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 19 0 R /XYZ 62.69291 712.8661 0 ]
+/Rect [ 62.69291 467.7411 106.2169 479.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+71 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 411.4911 205.1099 425.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+72 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 370.7411 106.2169 382.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+73 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 326.7411 106.2169 338.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+74 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 282.7411 106.2169 294.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+75 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 238.7411 106.2169 250.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+76 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 194.7411 106.2169 206.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+77 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 25 0 R /XYZ 62.69291 666.8661 0 ]
+/Rect [ 62.69291 150.7411 106.2169 162.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+78 0 obj
+<<
+/Length 11365
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 508.7827 28.34646 Tm (Page 13) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 770.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 303.171 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Part 2: Watching processes with ps, top and htop \(25 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 437.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 328 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 312 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 312 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 312 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 292 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 280 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (Which command lists the processes of all users) Tj T* (with their CPU and memory use?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 268 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 248 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 236 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Which column of ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps aux) Tj /F1 9 Tf 0 0 0 rg ( shows the process) Tj T* (state?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 224 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 204 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 192 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Why does ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps aux | grep sleep) Tj /F1 9 Tf 0 0 0 rg ( also show) Tj T* (a line for ) Tj /F3 9 Tf .639216 .082353 .082353 rg (grep) Tj /F1 9 Tf 0 0 0 rg (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 180 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 160 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 136 cm
+q
+BT 1 0 0 1 0 27 Tm -0.120168 Tw 12 TL /F1 9 Tf 0 0 0 rg (In the ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Tasks:) Tj /F1 9 Tf 0 0 0 rg ( line of ) Tj /F3 9 Tf .639216 .082353 .082353 rg (top) Tj /F1 9 Tf 0 0 0 rg ( on your machine, how) Tj T* 0 Tw (many processes are running, sleeping, stopped) Tj T* (and zombie?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 136 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 116 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 104 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Which key sorts ) Tj /F3 9 Tf .639216 .082353 .082353 rg (top) Tj /F1 9 Tf 0 0 0 rg ( by memory? Which key) Tj T* (quits it?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 92 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 72 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 60 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Which ) Tj /F3 9 Tf .639216 .082353 .082353 rg (htop) Tj /F1 9 Tf 0 0 0 rg ( key shows the tree of parents and) Tj T* (children? Which one quits?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 48 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 2, Q 7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 16 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Name two things ) Tj /F3 9 Tf .639216 .082353 .082353 rg (htop) Tj /F1 9 Tf 0 0 0 rg ( offers that plain ) Tj /F3 9 Tf .639216 .082353 .082353 rg (top) Tj /F1 9 Tf 0 0 0 rg  T* (does not at first glance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 328 m 481.8898 328 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 328 l S
+n 481.8898 0 m 481.8898 328 l S
+n 0 308 m 481.8898 308 l S
+n 0 264 m 481.8898 264 l S
+n 0 220 m 481.8898 220 l S
+n 0 176 m 481.8898 176 l S
+n 0 132 m 481.8898 132 l S
+n 0 88 m 481.8898 88 l S
+n 0 44 m 481.8898 44 l S
+n 79.37008 0 m 79.37008 328 l S
+n 283.4646 0 m 283.4646 328 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 429.8661 cm
+Q
+q
+1 0 0 1 62.69291 409.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 142.417 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Part 3: Job control \(25 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 120.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 284 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 268 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 268 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 268 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 248 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 3, Q 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 248 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (What does the ) Tj /F3 9 Tf .639216 .082353 .082353 rg (&) Tj /F1 9 Tf 0 0 0 rg ( at the end of a command do?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 224 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 204 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 3, Q 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 192 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (What is the difference between ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+C) Tj /F1 9 Tf 0 0 0 rg ( and) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 9 Tf 0 0 0 rg (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 180 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 160 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 3, Q 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 148 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Which state letter does ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps) Tj /F1 9 Tf 0 0 0 rg ( show for a job) Tj T* (stopped with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 9 Tf 0 0 0 rg (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 136 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 116 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 3, Q 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 92 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 27 Tm /F1 9 Tf 12 TL (Which command resumes stopped job number) Tj T* (2 in the background? Which brings it to the) Tj T* (foreground?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 92 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 72 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 3, Q 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 72 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (How do you terminate job number 3?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 48 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 3, Q 6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 4 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (While ) Tj /F3 9 Tf .639216 .082353 .082353 rg (yes > /dev/null) Tj /F1 9 Tf 0 0 0 rg ( runs, which process) Tj T* (is at the top of ) Tj /F3 9 Tf .639216 .082353 .082353 rg (top) Tj /F1 9 Tf 0 0 0 rg (, and about how much ) Tj /F3 9 Tf .639216 .082353 .082353 rg (%CPU) Tj /F1 9 Tf 0 0 0 rg  T* (does it use?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 284 m 481.8898 284 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 284 l S
+n 481.8898 0 m 481.8898 284 l S
+n 0 264 m 481.8898 264 l S
+n 0 220 m 481.8898 220 l S
+n 0 176 m 481.8898 176 l S
+n 0 132 m 481.8898 132 l S
+n 0 88 m 481.8898 88 l S
+n 0 44 m 481.8898 44 l S
+n 79.37008 0 m 79.37008 284 l S
+n 283.4646 0 m 283.4646 284 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 112.8661 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 345.1575 732.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(ps aux) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 688.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(The STAT column\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 634.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(grep is itself a running process and its) Tj
+T*
+(command line contains the word sleep\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 590.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(Running\072 \137\137\137\137) Tj
+(  Sleeping\072 \137\137\137\137) Tj
+T*
+(Stopped\072 \137\137\137\137) Tj
+(  Zombie\072 \137\137\137\137) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 556.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(M sorts by memory\054 q quits\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 512.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(F5 shows the tree\054 F10 quits\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 458.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(Colored bars\054 and mouse support with) Tj
+T*
+(scrolling\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 361.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(Runs the command in the background\073 the) Tj
+T*
+(prompt returns immediately\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 317.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(Ctrl\053C terminates the foreground job\056 Ctrl\053Z) Tj
+T*
+(suspends it\054 and it can be resumed\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 283.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(T) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 229.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(bg \0452 resumes it in the background\073 fg \0452) Tj
+T*
+(brings it to the foreground\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 195.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(kill \0453) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 151.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(yes\054 about 100\045 CPU \050one core\051\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+79 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+80 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+81 0 obj
+<<
+/Annots [ 82 0 R 83 0 R 84 0 R 85 0 R 86 0 R 87 0 R 88 0 R 89 0 R 90 0 R 91 0 R 92 0 R 93 0 R 94 0 R 95 0 R ]
+/Contents 96 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 97 0 R
+/F2 9 0 R
+/F2-0 98 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+82 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 772.4911 205.7149 786.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+83 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 731.7411 106.2169 743.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+84 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 687.7411 106.2169 699.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+85 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 643.7411 106.2169 655.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+86 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 599.7411 106.2169 611.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+87 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 555.7411 106.2169 567.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+88 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 511.7411 106.2169 523.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+89 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 31 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 467.7411 106.2169 479.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+90 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 35 0 R /XYZ 62.69291 443.8661 0 ]
+/Rect [ 62.69291 411.4911 221.0159 425.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+91 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 35 0 R /XYZ 62.69291 443.8661 0 ]
+/Rect [ 62.69291 370.7411 118.7179 382.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+92 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 35 0 R /XYZ 62.69291 443.8661 0 ]
+/Rect [ 62.69291 314.7411 118.7179 326.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+93 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 35 0 R /XYZ 62.69291 443.8661 0 ]
+/Rect [ 62.69291 258.7411 118.7179 270.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+94 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 35 0 R /XYZ 62.69291 443.8661 0 ]
+/Rect [ 62.69291 202.7411 118.7179 214.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+95 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 35 0 R /XYZ 62.69291 443.8661 0 ]
+/Rect [ 62.69291 146.7411 118.7179 158.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+96 0 obj
+<<
+/Length 11363
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 508.7827 28.34646 Tm (Page 14) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 770.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 143.022 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Part 4: Automate it \(30 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 437.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 328 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 312 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 312 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 312 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 292 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 280 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Why does ) Tj /F3 9 Tf .639216 .082353 .082353 rg (name = "Ali") Tj /F1 9 Tf 0 0 0 rg ( fail, while) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (name="Ali") Tj /F1 9 Tf 0 0 0 rg ( works?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 268 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 248 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 236 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (What does ) Tj /F3 9 Tf .639216 .082353 .082353 rg ($1) Tj /F1 9 Tf 0 0 0 rg ( contain when you run) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (./greet.sh Sara) Tj /F1 9 Tf 0 0 0 rg (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 224 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 204 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 204 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf 0 0 0 rg (What does ) Tj /F3 9 Tf .639216 .082353 .082353 rg ($\(date +%H:%M\)) Tj /F1 9 Tf 0 0 0 rg ( do?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 180 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 160 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 148 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (What does ) Tj /F3 9 Tf .639216 .082353 .082353 rg (echo $?) Tj /F1 9 Tf 0 0 0 rg ( print after a successful) Tj T* (command? After ) Tj /F3 9 Tf .639216 .082353 .082353 rg (pgrep -x nosuchproc) Tj /F1 9 Tf 0 0 0 rg (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 136 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 116 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (Which command shows the free disk space in) Tj T* (human-readable units?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 92 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 72 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 60 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Which command creates a compressed archive) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (backup.tar.gz) Tj /F1 9 Tf 0 0 0 rg ( of the folder ) Tj /F3 9 Tf .639216 .082353 .082353 rg (data) Tj /F1 9 Tf 0 0 0 rg (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 48 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 43.524 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 4, Q 7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 16 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Which command lists the content of) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (backup.tar.gz) Tj /F1 9 Tf 0 0 0 rg ( without extracting it?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 328 m 481.8898 328 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 328 l S
+n 481.8898 0 m 481.8898 328 l S
+n 0 308 m 481.8898 308 l S
+n 0 264 m 481.8898 264 l S
+n 0 220 m 481.8898 220 l S
+n 0 176 m 481.8898 176 l S
+n 0 132 m 481.8898 132 l S
+n 0 88 m 481.8898 88 l S
+n 0 44 m 481.8898 44 l S
+n 79.37008 0 m 79.37008 328 l S
+n 283.4646 0 m 283.4646 328 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 429.8661 cm
+Q
+q
+1 0 0 1 62.69291 409.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 158.323 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Part 5: Mini challenge \(15 min\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 104.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 300 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 284 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 284 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 284 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 264 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 56.025 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 5, Task 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 252 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Start two background jobs: ) Tj /F3 9 Tf .639216 .082353 .082353 rg (sleep 500 &) Tj /F1 9 Tf 0 0 0 rg ( and) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (yes > /dev/null &) Tj /F1 9 Tf 0 0 0 rg (. Check them with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (jobs) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 228 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 208 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 56.025 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 5, Task 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 196 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Use ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps) Tj /F1 9 Tf 0 0 0 rg ( to find the PID and the state letter of the) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (yes) Tj /F1 9 Tf 0 0 0 rg ( process. Write them down.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 172 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 152 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 56.025 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 5, Task 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 140 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Run ) Tj /F3 9 Tf .639216 .082353 .082353 rg (./monitor.sh yes) Tj /F1 9 Tf 0 0 0 rg ( and write what it) Tj T* (prints.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 116 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 96 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 56.025 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 5, Task 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 72 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Bring ) Tj /F3 9 Tf .639216 .082353 .082353 rg (yes) Tj /F1 9 Tf 0 0 0 rg ( to the foreground, suspend it with) Tj T* -0.032168 Tw /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 9 Tf 0 0 0 rg (, check that its state is now ) Tj /F3 9 Tf .639216 .082353 .082353 rg (T) Tj /F1 9 Tf 0 0 0 rg (, then send) Tj T* 0 Tw (it back to the background with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (bg) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 60 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 40 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 56.025 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Part 5, Task 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 28 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Kill both jobs with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (kill) Tj /F1 9 Tf 0 0 0 rg (. Prove they are gone) Tj T* (with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (jobs) Tj /F1 9 Tf 0 0 0 rg ( and with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (./monitor.sh yes) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 300 m 481.8898 300 l S
+n 0 0 m 481.8898 0 l S
+n 0 0 m 0 300 l S
+n 481.8898 0 m 481.8898 300 l S
+n 0 280 m 481.8898 280 l S
+n 0 224 m 481.8898 224 l S
+n 0 168 m 481.8898 168 l S
+n 0 112 m 481.8898 112 l S
+n 0 56 m 481.8898 56 l S
+n 79.37008 0 m 79.37008 300 l S
+n 283.4646 0 m 283.4646 300 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 96.86614 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 345.1575 711.8161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 22.05 Tm
+/F1-0 9 Tf
+10.35 TL
+(With spaces\054 bash reads name as a command) Tj
+T*
+(and \075 and \042Ali\042 as its arguments\056 No spaces) Tj
+T*
+(are allowed around \075\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 688.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(Sara) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 634.1661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 11.7 Tm
+/F1-0 9 Tf
+10.35 TL
+(Runs date and substitutes its output\072 the) Tj
+T*
+(current time as hours\072minutes\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 600.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(0 after success\073 1 after pgrep \055x nosuchproc\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 556.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(df \055h) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 512.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(tar \055czf backup\056tar\056gz data) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 468.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(tar \055tzf backup\056tar\056gz) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 340.4661 cm
+q
+BT
+1 0 0 1 0 32.4 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(sleep 500 \046) Tj
+T*
+(yes \076 \057dev\057null \046) Tj
+T*
+(jobs) Tj
+T*
+(Both are Running\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 305.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(ps \055C yes \055o pid\054stat\054cmd) Tj
+T*
+(PID\072 \137\137\137\137\137\137) Tj
+(  State\072 R) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 259.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(yes is running) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 172.4661 cm
+q
+BT
+1 0 0 1 0 32.4 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(fg \0452\054 then Ctrl\053Z) Tj
+T*
+(ps \055C yes \055o pid\054stat\054cmd) Tj
+(  \050state) Tj
+T*
+(T\051) Tj
+T*
+(bg \0452) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 116.4661 cm
+q
+BT
+1 0 0 1 0 32.4 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(kill \0451 \0452) Tj
+T*
+(jobs \050Terminated\054 then empty\051) Tj
+T*
+(\056\057monitor\056sh yes prints\072) Tj
+T*
+(yes is NOT running) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+97 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+98 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+99 0 obj
+<<
+/Annots [ 100 0 R 101 0 R 102 0 R 103 0 R 104 0 R 105 0 R 106 0 R 107 0 R 108 0 R 109 0 R 110 0 R 111 0 R ]
+/Contents 112 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 113 0 R
+/F2 9 0 R
+/F2-0 114 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+100 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 772.4911 220.4109 786.4911 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+101 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 731.7411 125.2069 743.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+102 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 675.7411 125.2069 687.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+103 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 619.7411 125.2069 631.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+104 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 563.7411 125.2069 575.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+105 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 507.7411 125.2069 519.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+106 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 451.7411 125.2069 463.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+107 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 395.7411 125.2069 407.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+108 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 339.7411 125.2069 351.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+109 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 247.7411 125.2069 259.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+110 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 191.7411 130.2109 203.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+111 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 135.7411 130.2109 147.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+112 0 obj
+<<
+/Length 11696
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 508.7827 28.34646 Tm (Page 15) Tj T* ET
+Q
+q
+1 0 0 1 62.69291 770.8661 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.625 m 157.718 1.625 l S
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (Homework: Process Detective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 56.69291 93.86614 cm
+q
+.043137 .32549 .580392 rg
+n 0 672 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 656 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 656 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 656 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 636 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 612 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Run ) Tj /F3 9 Tf .639216 .082353 .082353 rg (echo $$) Tj /F1 9 Tf 0 0 0 rg ( and ) Tj /F3 9 Tf .639216 .082353 .082353 rg (echo $PPID) Tj /F1 9 Tf 0 0 0 rg (. Write both) Tj T* (numbers. Then run ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps -p $PPID -o comm=) Tj /F1 9 Tf 0 0 0 rg  T* (and write the name of your shell's parent.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 600 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 580 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 556 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Run ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps aux --sort=-%mem | head -n 6) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* (Write the names of the 5 processes that use the) Tj T* (most memory.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 544 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 524 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 500 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Count the processes on your system with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ps) Tj T* (aux | wc -l) Tj /F1 9 Tf 0 0 0 rg (. Subtract 1 for the header line) Tj T* (and write the number.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 488 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 468 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 444 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Start ) Tj /F3 9 Tf .639216 .082353 .082353 rg (top) Tj /F1 9 Tf 0 0 0 rg ( and copy the numbers of its ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Tasks:) Tj /F1 9 Tf 0 0 0 rg  T* (line \(total, running, sleeping, stopped, zombie\).) Tj T* (Quit with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (q) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 432 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 412 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 388 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Start ) Tj /F3 9 Tf .639216 .082353 .082353 rg (htop) Tj /F1 9 Tf 0 0 0 rg (, press ) Tj /F3 9 Tf .639216 .082353 .082353 rg (F5) Tj /F1 9 Tf 0 0 0 rg ( for the tree view, and write) Tj T* (the chain of parents from ) Tj /F3 9 Tf .639216 .082353 .082353 rg (systemd) Tj /F1 9 Tf 0 0 0 rg ( down to) Tj T* (your ) Tj /F3 9 Tf .639216 .082353 .082353 rg (htop) Tj /F1 9 Tf 0 0 0 rg (. Quit with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (F10) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 376 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 356 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 332 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Start ) Tj /F3 9 Tf .639216 .082353 .082353 rg (sleep 120 &) Tj /F1 9 Tf 0 0 0 rg ( three times. Show the list) Tj T* (of jobs, kill only job number 2, then show the list) Tj T* (again.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 320 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 300 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 264 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg (Start ) Tj /F3 9 Tf .639216 .082353 .082353 rg (sleep 200) Tj /F1 9 Tf 0 0 0 rg ( in the foreground, suspend it,) Tj T* (resume it in the background, bring it back to the) Tj T* (foreground, and stop it. Write the commands) Tj T* (and keys you used, in order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 264 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 244 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 172 cm
+q
+BT 1 0 0 1 0 75 Tm 12 TL /F1 9 Tf 0 0 0 rg (Write a script ) Tj /F3 9 Tf .639216 .082353 .082353 rg (procinfo.sh) Tj /F1 9 Tf 0 0 0 rg ( that takes a) Tj T* (process name as argument. If the process is) Tj T* (running, it prints ) Tj /F3 9 Tf .639216 .082353 .082353 rg (NAME is running \(PID:) Tj T* (first_pid_found\)) Tj /F1 9 Tf 0 0 0 rg (; otherwise ) Tj /F3 9 Tf .639216 .082353 .082353 rg (NAME is not) Tj T* (running) Tj /F1 9 Tf 0 0 0 rg (. With no argument it prints a usage) Tj T* (message. Make it executable and test it with) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (bash) Tj /F1 9 Tf 0 0 0 rg ( and with a name that does not exist.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 208 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 152 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 62.514 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL (Homework, Q 9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 128 cm
+q
+BT 1 0 0 1 0 27 Tm 12 TL /F1 9 Tf 0 0 0 rg (Run ) Tj /F3 9 Tf .639216 .082353 .082353 rg (df -h /) Tj /F1 9 Tf 0 0 0 rg ( and write the percentage used.) Tj T* (Run ) Tj /F3 9 Tf .639216 .082353 .082353 rg (du -sh ~) Tj /F1 9 Tf 0 0 0 rg ( and write the size of your home) Tj T* (folder.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 116 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 96 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 67.518 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL -0.073961 Tw (Homework, Q 10) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 85.37008 60 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg (Create a folder ) Tj /F3 9 Tf .639216 .082353 .082353 rg (homework3) Tj /F1 9 Tf 0 0 0 rg ( with 3 text files.) Tj T* (Archive it as ) Tj /F3 9 Tf .639216 .082353 .082353 rg (homework3.tar.gz) Tj /F1 9 Tf 0 0 0 rg (, list the) Tj T* (archive, delete the folder, extract the archive,) Tj T* (and prove with ) Tj /F3 9 Tf .639216 .082353 .082353 rg (ls) Tj /F1 9 Tf 0 0 0 rg ( that the files are back.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 60 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 40 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 67.518 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL -0.073961 Tw (Homework, Q 11) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 85.37008 28 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (What is a zombie process? Why can you not) Tj T* (remove it by killing it?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 672 m 481.8898 672 l S
+n 0 0 m 0 672 l S
+n 481.8898 0 m 481.8898 672 l S
+n 0 0 m 481.8898 0 l S
+n 0 652 m 481.8898 652 l S
+n 0 596 m 481.8898 596 l S
+n 0 540 m 481.8898 540 l S
+n 0 484 m 481.8898 484 l S
+n 0 428 m 481.8898 428 l S
+n 0 372 m 481.8898 372 l S
+n 0 316 m 481.8898 316 l S
+n 0 260 m 481.8898 260 l S
+n 0 168 m 481.8898 168 l S
+n 0 112 m 481.8898 112 l S
+n 0 56 m 481.8898 56 l S
+n 79.37008 0 m 79.37008 672 l S
+n 283.4646 0 m 283.4646 672 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 345.1575 722.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(Shell PID\072 \137\137\137\137\137\137) Tj
+(  PPID\072 \137\137\137\137\137\137) Tj
+T*
+(Parent name\072 \137\137\137\137\137\137\137\137\137\137\137\137\137\137) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 666.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(1\056 \137\137\137\137\137\137) Tj
+(  2\056 \137\137\137\137\137\137) Tj
+(  3\056 \137\137\137\137\137\137) Tj
+T*
+(4\056 \137\137\137\137\137\137) Tj
+(  5\056 \137\137\137\137\137\137) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 620.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(Number of processes\072 \137\137\137\137\137\137) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 554.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(total \137\137\137 running \137\137\137 sleeping \137\137\137) Tj
+T*
+(stopped \137\137\137 zombie \137\137\137) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 498.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(systemd \076 \137\137\137\137\137\137\137\137\137\137\137\137\137\137) Tj
+T*
+(\076 \137\137\137\137\137\137\137\137\137\137\137\137\137\137 \076 htop) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 421.4661 cm
+q
+BT
+1 0 0 1 0 32.4 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(sleep 120 \046) Tj
+(  \0503 times\051) Tj
+T*
+(jobs) Tj
+T*
+(kill \0452) Tj
+T*
+(jobs) Tj
+(  \050jobs 1 and 3 remain\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 396.5161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 1.35 Tm
+/F1-0 9 Tf
+10.35 TL
+(sleep 200\054 Ctrl\053Z\054 bg \0451\054 fg \0451\054 Ctrl\053C) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 288.7661 cm
+q
+BT
+1 0 0 1 0 53.1 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(See the full procinfo\056sh script on) Tj
+T*
+(page 17\056) Tj
+T*
+(chmod \053x procinfo\056sh) Tj
+T*
+(\056\057procinfo\056sh) Tj
+T*
+(\056\057procinfo\056sh bash) Tj
+T*
+(\056\057procinfo\056sh nosuchproc) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 238.1661 cm
+q
+BT
+1 0 0 1 0 11.7 Tm
+10.35 TL
+/F2-0 9 Tf
+0.066667 0.066667 0.066667 rg
+(Used\072 \137\137\137\137\137\137 \045) Tj
+T*
+(Home folder size\072 \137\137\137\137\137\137) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 153.9911 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 40.375 Tm
+/F1-0 8.5 Tf
+9.775 TL
+(mkdir homework3\073 cd homework3\073 touch a\056txt) Tj
+T*
+(b\056txt c\056txt\073 cd \056\056\073 tar \055czf homework3\056tar\056gz) Tj
+T*
+(homework3\073 tar \055tzf homework3\056tar\056gz\073 rm \055r) Tj
+T*
+(homework3\073 tar \055xzf homework3\056tar\056gz\073 ls) Tj
+T*
+(homework3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 105.4661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 32.4 Tm
+/F1-0 9 Tf
+10.35 TL
+(A finished process whose parent has not yet) Tj
+T*
+(read its exit status\056 It is already dead\054 so kill) Tj
+T*
+(has no effect\073 it goes when the parent reads) Tj
+T*
+(the status or ends\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+113 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+114 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+115 0 obj
+<<
+/Annots [ 116 0 R 117 0 R ]
+/Contents 118 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 119 0 R
+/F2 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+116 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 750.7411 130.2109 762.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+117 0 obj
+<<
+/Border [ 0 0 0 ]
+/Contents ()
+/Dest [ 40 0 R /XYZ 62.69291 788.8661 0 ]
+/Rect [ 62.69291 694.7411 130.2109 706.7411 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+118 0 obj
+<<
+/Length 2917
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.533333 .533333 .533333 rg
+BT 1 0 0 1 56.69291 28.34646 Tm (Linux & Shell Lab 3: Student worksheet) Tj T* ET
+BT 1 0 0 1 508.7827 28.34646 Tm (Page 16) Tj T* ET
+Q
+q
+1 0 0 1 56.69291 652.8661 cm
+q
+.043137 .32549 .580392 rg
+n 0 132 481.8898 -20 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 85.37008 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Question) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 116 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL (Your answer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 96 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 67.518 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL -0.073961 Tw (Homework, Q 12) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 85.37008 84 cm
+q
+BT 1 0 0 1 0 15 Tm 12 TL /F1 9 Tf 0 0 0 rg (Explain the difference between ) Tj /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+C) Tj /F1 9 Tf 0 0 0 rg ( and) Tj T* /F3 9 Tf .639216 .082353 .082353 rg (Ctrl+Z) Tj /F1 9 Tf 0 0 0 rg (, and between ) Tj /F3 9 Tf .639216 .082353 .082353 rg (bg) Tj /F1 9 Tf 0 0 0 rg ( and ) Tj /F3 9 Tf .639216 .082353 .082353 rg (fg) Tj /F1 9 Tf 0 0 0 rg (.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 60 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 40 cm
+q
+.043137 .32549 .580392 rg
+.043137 .32549 .580392 RG
+n 0 1.875 m 67.518 1.875 l S
+BT 1 0 0 1 0 3 Tm /F1 9 Tf 12 TL -0.073961 Tw (Homework, Q 13) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 85.37008 28 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 15 Tm /F1 9 Tf 12 TL (Describe the lifecycle of a process using the) Tj T* (words fork, running, sleeping and terminated.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 289.4646 4 cm
+q
+BT 1 0 0 1 0 39 Tm 12 TL /F1 9 Tf 0 0 0 rg ( ) Tj  T* ( ) Tj  T* ( ) Tj  T* ( ) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.780392 .807843 .839216 RG
+.4 w
+n 0 132 m 481.8898 132 l S
+n 0 112 m 0 132 l S
+n 0 0 m 0 112 l S
+n 481.8898 112 m 481.8898 132 l S
+n 481.8898 0 m 481.8898 112 l S
+n 0 0 m 481.8898 0 l S
+n 0 112 m 481.8898 112 l S
+n 79.37008 112 m 79.37008 132 l S
+n 283.4646 112 m 283.4646 132 l S
+n 0 56 m 481.8898 56 l S
+n 79.37008 0 m 79.37008 112 l S
+n 283.4646 0 m 283.4646 112 l S
+Q
+Q
+Q
+q
+1 0 0 1 62.69291 644.8661 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+1 0 0 1 345.1575 730.8161 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 22.05 Tm
+/F1-0 9 Tf
+10.35 TL
+(Ctrl\053C terminates\073 Ctrl\053Z pauses\056 bg resumes) Tj
+T*
+(a job in the background\073 fg brings it to the) Tj
+T*
+(foreground\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 345.1575 664.4661 cm
+q
+0.066667 0.066667 0.066667 rg
+BT
+1 0 0 1 0 32.4 Tm
+/F1-0 9 Tf
+10.35 TL
+(fork creates it\073 it is running when it has the) Tj
+T*
+(CPU\054 sleeping while it waits for an event\054 and) Tj
+T*
+(terminated when it ends \050zombie until the) Tj
+T*
+(parent reads its status\051\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+119 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+120 0 obj
+<<
+/Contents 121 0 R
+/MediaBox [ 0 0 595.28 841.89 ]
+/Resources <<
+/Font 122 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+121 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 382
+>>
+stream
+GasJLcVMD3*6%CE(!j,e1Ci-!eUc[ge7di-PBq8h%+]8qf?FaL#QAs8!V$EF9+N]EIGVGoJq/B?G?+dC!eUjfariId@=JQ&NH<K%3WfhM*qoD)V],ad30"84M;DfDb4ho]5/JnG1$YX).@jK;[dYE2+:^Vu!@TZn[N??hJ_bsp<9_4Uq+:AH%Ckr.%/4_QnDu/+*_nCBUpd0<1FYT7M@.X7S)eSuQ^FgbgHOnuP`@n&U2>@Qk+Ga"*t=2a;g->r^/a43r<($j5HRpHET:Ar2mS1QJE*)&Ys]b!'YXd24Zas#]=iS$a/rA,r&Y`+U2P[P:8erQS(:3pLjM'^B4J#VZ"G/=Zh5C1V3Q3;-2Yl-2;]2'/&Dnu4ZPPF2B]?D~>
+endstream
+endobj
+122 0 obj
+<<
+/F1 123 0 R
+/F2 124 0 R
+/F3 125 0 R
+>>
+endobj
+123 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+124 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+125 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 126
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000228 00000 n 
+0000000277 00000 n 
+0000000569 00000 n 
+0000009575 00000 n 
+0000009614 00000 n 
+0000009721 00000 n 
+0000009828 00000 n 
+0000009940 00000 n 
+0000010046 00000 n 
+0000010197 00000 n 
+0000010582 00000 n 
+0000010835 00000 n 
+0000016192 00000 n 
+0000016564 00000 n 
+0000016821 00000 n 
+0000025865 00000 n 
+0000025973 00000 n 
+0000026230 00000 n 
+0000034938 00000 n 
+0000035046 00000 n 
+0000035248 00000 n 
+0000037996 00000 n 
+0000038049 00000 n 
+0000038306 00000 n 
+0000047479 00000 n 
+0000047587 00000 n 
+0000047844 00000 n 
+0000056506 00000 n 
+0000056614 00000 n 
+0000056816 00000 n 
+0000059174 00000 n 
+0000059376 00000 n 
+0000061506 00000 n 
+0000061763 00000 n 
+0000069797 00000 n 
+0000069905 00000 n 
+0000070107 00000 n 
+0000071852 00000 n 
+0000072054 00000 n 
+0000074691 00000 n 
+0000075064 00000 n 
+0000075232 00000 n 
+0000075400 00000 n 
+0000075568 00000 n 
+0000075736 00000 n 
+0000075904 00000 n 
+0000076072 00000 n 
+0000076240 00000 n 
+0000076408 00000 n 
+0000076576 00000 n 
+0000076744 00000 n 
+0000076912 00000 n 
+0000086683 00000 n 
+0000086723 00000 n 
+0000086831 00000 n 
+0000086982 00000 n 
+0000087367 00000 n 
+0000087620 00000 n 
+0000092977 00000 n 
+0000093349 00000 n 
+0000093724 00000 n 
+0000093893 00000 n 
+0000094062 00000 n 
+0000094231 00000 n 
+0000094400 00000 n 
+0000094569 00000 n 
+0000094738 00000 n 
+0000094907 00000 n 
+0000095076 00000 n 
+0000095245 00000 n 
+0000095414 00000 n 
+0000095583 00000 n 
+0000095752 00000 n 
+0000095921 00000 n 
+0000096090 00000 n 
+0000096259 00000 n 
+0000107678 00000 n 
+0000107786 00000 n 
+0000107892 00000 n 
+0000108260 00000 n 
+0000108429 00000 n 
+0000108598 00000 n 
+0000108767 00000 n 
+0000108936 00000 n 
+0000109105 00000 n 
+0000109274 00000 n 
+0000109443 00000 n 
+0000109612 00000 n 
+0000109781 00000 n 
+0000109950 00000 n 
+0000110119 00000 n 
+0000110288 00000 n 
+0000110457 00000 n 
+0000110626 00000 n 
+0000122043 00000 n 
+0000122151 00000 n 
+0000122257 00000 n 
+0000122626 00000 n 
+0000122796 00000 n 
+0000122966 00000 n 
+0000123136 00000 n 
+0000123306 00000 n 
+0000123476 00000 n 
+0000123646 00000 n 
+0000123816 00000 n 
+0000123986 00000 n 
+0000124156 00000 n 
+0000124326 00000 n 
+0000124496 00000 n 
+0000124666 00000 n 
+0000136417 00000 n 
+0000136526 00000 n 
+0000136633 00000 n 
+0000136909 00000 n 
+0000137079 00000 n 
+0000137249 00000 n 
+0000140220 00000 n 
+0000140329 00000 n 
+0000140530 00000 n 
+0000141005 00000 n 
+0000141064 00000 n 
+0000141173 00000 n 
+0000141287 00000 n 
+trailer
+<<
+/Size 126
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+141394
+%%EOF
